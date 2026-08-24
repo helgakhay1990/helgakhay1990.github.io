@@ -167,6 +167,9 @@ h1{font-size:clamp(42px,7vw,74px);letter-spacing:-.025em;margin:16px 0 0}
 .job-head{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
 .job-head h3{font-size:21px}
 .job-when{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;color:var(--ink-faint);letter-spacing:.05em}
+.yr{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;color:var(--accent);letter-spacing:.03em;font-variant-numeric:tabular-nums;margin-right:10px}
+.prev li{display:flex;flex-wrap:wrap;gap:0 2px;align-items:baseline}
+.prev li b{font-weight:600}
 ul{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:10px}
 li{padding-left:22px;position:relative;font-size:16px;color:var(--ink-soft);line-height:1.55}
 li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:1px;background:var(--accent)}
@@ -325,7 +328,17 @@ footer{border-top:1px solid var(--rule-soft);padding:26px 0 46px;font-size:13.5p
         </div>
         <ul><li>Экономист, МГУП</li></ul>
       </div>
-      <div class="todo" style="display:block;padding:14px 16px;line-height:1.5">Опыт до 2022 года — нужна фактура</div>
+      <div class="job">
+        <div class="job-head">
+          <h3>До этого</h3>
+          <span class="job-when">2005 — 2019</span>
+        </div>
+        <ul class="prev">
+          <li><span class="yr">2015–2019</span><b>Руководитель офиса</b>, турагентство</li>
+          <li><span class="yr">2007–2015</span>Турагентство</li>
+          <li><span class="yr">2005–2007</span>Продавец-консультант, сеть магазинов Zara</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
