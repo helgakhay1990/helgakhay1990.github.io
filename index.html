@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ольга Хайдукова</title>
+  <meta name="description" content="Продюсер запусков онлайн-образования. Веду запуски под ключ и строю под них ИИ-автоматизацию. Проектная работа и консалтинг.">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ольга Хайдукова — продюсер запусков">
+  <meta property="og:description" content="Запуски онлайн-образования под ключ и ИИ-автоматизация процессов. Проектная работа.">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230E6B62'/><text x='16' y='23' font-size='19' font-family='Georgia,serif' fill='%23EFF2F1' text-anchor='middle'>О</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <style>
+    html{-webkit-text-size-adjust:100%}
+    *{margin:0}
+    img,svg{display:block;max-width:100%}
+  </style>
+</head>
+<body>
+<style>
+:root{
+  --paper:#EFF2F1;
+  --raised:#F9FBFA;
+  --ink:#141D1C;
+  --ink-soft:#48544F;
+  --ink-faint:#78847F;
+  --rule:#D5DBD8;
+  --rule-soft:#E3E8E5;
+  --accent:#0E6B62;
+  --accent-ink:#0A544D;
+  --accent-wash:rgba(14,107,98,.08);
+  --ochre:#9C6714;
+  --todo-bg:rgba(156,103,20,.10);
+  --todo-line:rgba(156,103,20,.45);
+  --shadow:0 1px 2px rgba(20,29,28,.05), 0 8px 24px -16px rgba(20,29,28,.28);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0E1615;
+    --raised:#161F1D;
+    --ink:#E7EDEA;
+    --ink-soft:#A2AEA9;
+    --ink-faint:#75817C;
+    --rule:#27322F;
+    --rule-soft:#1D2624;
+    --accent:#59C2B2;
+    --accent-ink:#7FD4C6;
+    --accent-wash:rgba(89,194,178,.11);
+    --ochre:#D2A253;
+    --todo-bg:rgba(210,162,83,.12);
+    --todo-line:rgba(210,162,83,.45);
+    --shadow:0 1px 2px rgba(0,0,0,.35), 0 8px 24px -16px rgba(0,0,0,.7);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0E1615;
+  --raised:#161F1D;
+  --ink:#E7EDEA;
+  --ink-soft:#A2AEA9;
+  --ink-faint:#75817C;
+  --rule:#27322F;
+  --rule-soft:#1D2624;
+  --accent:#59C2B2;
+  --accent-ink:#7FD4C6;
+  --accent-wash:rgba(89,194,178,.11);
+  --ochre:#D2A253;
+  --todo-bg:rgba(210,162,83,.12);
+  --todo-line:rgba(210,162,83,.45);
+  --shadow:0 1px 2px rgba(0,0,0,.35), 0 8px 24px -16px rgba(0,0,0,.7);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Golos Text","Helvetica Neue",Arial,sans-serif;
+  font-size:17px;
+  line-height:1.62;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-family:Spectral,Georgia,"Times New Roman",serif;font-weight:600;text-wrap:balance;margin:0;line-height:1.18}
+p{margin:0}
+a{color:var(--accent-ink);text-decoration-color:color-mix(in srgb,var(--accent) 40%,transparent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+
+/* ── рельс: моношрифтовая метка слева, содержимое справа ── */
+.rail{display:grid;grid-template-columns:132px minmax(0,1fr);gap:36px;align-items:start}
+.tag{
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:11px;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--ink-faint);padding-top:.55em;white-space:nowrap;
+}
+.tag::before{content:"";display:inline-block;width:14px;height:1px;background:var(--accent);vertical-align:middle;margin-right:9px;opacity:.85}
+@media (max-width:760px){
+  .rail{grid-template-columns:1fr;gap:14px}
+  .tag{padding-top:0}
+}
+
+section{border-top:1px solid var(--rule-soft);padding:62px 0}
+section:first-of-type{border-top:0}
+.stack{display:flex;flex-direction:column;gap:22px}
+.measure{max-width:62ch}
+h2{font-size:clamp(25px,3.1vw,33px);letter-spacing:-.01em}
+.lead{font-size:19px;color:var(--ink-soft)}
+
+/* ── шапка ── */
+header{padding:74px 0 58px}
+.eyebrow{
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);
+}
+h1{font-size:clamp(42px,7vw,74px);letter-spacing:-.025em;margin:16px 0 0}
+.role{font-size:clamp(20px,2.6vw,25px);font-family:Spectral,Georgia,serif;font-style:italic;color:var(--ink-soft);margin-top:10px}
+.pitch{font-size:20px;line-height:1.58;max-width:60ch;margin-top:26px}
+.pitch b{font-weight:600;color:var(--ink);box-shadow:inset 0 -.42em 0 var(--accent-wash)}
+
+.status{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:34px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-wash);flex:none}
+.status-txt{font-size:15px;color:var(--ink-soft)}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;
+  background:var(--ink);color:var(--paper);
+  padding:13px 22px;border-radius:2px;text-decoration:none;
+  font-weight:500;font-size:15.5px;transition:transform .15s ease,opacity .15s ease;
+}
+.btn:hover{transform:translateY(-1px);opacity:.9}
+.btn svg{width:14px;height:14px;flex:none}
+
+/* ── карточки услуг ── */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+.card{background:var(--raised);padding:26px 24px;display:flex;flex-direction:column;gap:11px}
+.card h3{font-size:19.5px}
+.card p{font-size:15.5px;color:var(--ink-soft);line-height:1.55}
+.card .out{
+  font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11px;
+  letter-spacing:.09em;text-transform:uppercase;color:var(--ink-faint);
+  margin-top:auto;padding-top:12px;border-top:1px dashed var(--rule);
+}
+
+/* ── конвейер этапов ── */
+.flow{display:flex;flex-direction:column;gap:0;counter-reset:step}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--rule-soft);align-items:baseline}
+.step:last-child{border-bottom:0}
+.step .n{
+  counter-increment:step;font-family:"JetBrains Mono",ui-monospace,monospace;
+  font-size:12.5px;color:var(--accent);font-variant-numeric:tabular-nums;
+}
+.step .n::before{content:counter(step,decimal-leading-zero)}
+.step h3{font-size:17.5px;font-family:"Golos Text",sans-serif;font-weight:600;margin-bottom:3px}
+.step p{font-size:15.5px;color:var(--ink-soft);line-height:1.55}
+
+/* ── цифры ── */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:26px 20px;margin-top:6px}
+.fig .v{font-family:Spectral,Georgia,serif;font-size:44px;line-height:1;color:var(--ochre);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.fig .k{font-size:14.5px;color:var(--ink-soft);margin-top:9px;line-height:1.45}
+
+/* ── опыт ── */
+.job{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.job-head{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
+.job-head h3{font-size:21px}
+.job-when{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;color:var(--ink-faint);letter-spacing:.05em}
+ul{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+li{padding-left:22px;position:relative;font-size:16px;color:var(--ink-soft);line-height:1.55}
+li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:1px;background:var(--accent)}
+li b{color:var(--ink);font-weight:600}
+
+/* ── стек ── */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;
+  padding:6px 11px;border:1px solid var(--rule);border-radius:2px;color:var(--ink-soft);background:var(--raised);
+}
+.chip.on{border-color:color-mix(in srgb,var(--accent) 45%,transparent);color:var(--accent-ink);background:var(--accent-wash)}
+.stack-group{display:flex;flex-direction:column;gap:11px}
+.stack-group .lbl{font-size:13px;color:var(--ink-faint);letter-spacing:.02em}
+
+/* ── заглушки под фактуру ── */
+.todo{
+  background:var(--todo-bg);border:1px dashed var(--todo-line);border-radius:2px;
+  padding:2px 8px;color:var(--ochre);font-size:.94em;
+  font-family:"JetBrains Mono",ui-monospace,monospace;
+}
+
+/* ── контакты ── */
+.contact{background:var(--raised);border:1px solid var(--rule);border-radius:3px;padding:34px 30px;display:flex;flex-direction:column;gap:20px;box-shadow:var(--shadow)}
+.contact h2{font-size:clamp(23px,2.8vw,29px)}
+.lines{display:flex;flex-direction:column;gap:12px}
+.line{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:baseline;font-size:16px}
+.line .k{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
+@media (max-width:520px){.line{grid-template-columns:1fr;gap:2px}}
+
+footer{border-top:1px solid var(--rule-soft);padding:26px 0 46px;font-size:13.5px;color:var(--ink-faint);display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+
+.reveal{opacity:0;transform:translateY(9px);animation:in .62s cubic-bezier(.2,.7,.3,1) forwards}
+.reveal:nth-child(2){animation-delay:.07s}
+.reveal:nth-child(3){animation-delay:.13s}
+@keyframes in{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .reveal{animation:none;opacity:1;transform:none}
+  .btn{transition:none}
+}
+</style>
+
+<div class="wrap">
+
+<header>
+  <div class="rail">
+    <div class="tag">Визитка</div>
+    <div>
+      <div class="eyebrow reveal">Продюсер запусков · проектная работа и консалтинг</div>
+      <h1 class="reveal">Ольга Хайдукова</h1>
+      <div class="role reveal">Веду запуски онлайн-образования и строю под них ИИ-автоматизацию</div>
+      <p class="pitch">Отвечаю за то, чтобы запуск состоялся в срок: концепция, лендинг, воронка, эфир, дожим. За три месяца собрала <b>рабочую систему из 16 ИИ-агентов и 21 сценария</b>, которая делает то, что обычно раздают пяти подрядчикам, — и запуски перестали упираться в чужие сроки.</p>
+      <div class="status">
+        <span class="dot" aria-hidden="true"></span>
+        <span class="status-txt">Беру проекты — <span class="todo">сколько часов в неделю</span></span>
+        <a class="btn" href="#contact">
+          Обсудить проект
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="rail">
+    <div class="tag">Что беру</div>
+    <div class="stack">
+      <h2>Четыре формата работы</h2>
+      <p class="lead measure">Беру либо запуск целиком, либо отдельный участок, который у команды проседает.</p>
+      <div class="grid2">
+        <div class="card">
+          <h3>Запуск под ключ</h3>
+          <p>От концепции до дожимной воронки: позиционирование, оффер, структура лендинга, программа эфира, письма и посты по сегментам, план касаний.</p>
+          <div class="out">Отдаю пакетом документов</div>
+        </div>
+        <div class="card">
+          <h3>Воронки и тексты</h3>
+          <p>Цепочки писем для почты и бота, анонсы в каналы, дожим до дедлайна. Разложены по сегментам, с вёрсткой и готовые к отправке.</p>
+          <div class="out">Готово к постановке в рассылку</div>
+        </div>
+        <div class="card">
+          <h3>Презентации эфиров</h3>
+          <p>Продающий сценарий вебинара слайд за слайдом и вёрстка деки в фирменном стиле — включая продающую часть, где обычно всё и рассыпается.</p>
+          <div class="out">Google Slides, PDF, PPTX</div>
+        </div>
+        <div class="card">
+          <h3>ИИ-автоматизация процессов</h3>
+          <p>Разбираю рутину отдела на шаги и собираю под неё агентов и сценарии: выгрузка документов, сборка материалов, обезличивание данных, отчёты.</p>
+          <div class="out">Работает без меня после сдачи</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="rail">
+    <div class="tag">Как устроено</div>
+    <div class="stack">
+      <h2>Запуск идёт по конвейеру, а не по переписке</h2>
+      <p class="lead measure">Каждый этап — отдельный сценарий с проверкой на выходе. Порядок жёсткий: следующий шаг забирает результат предыдущего, поэтому запуск не рассыпается, когда сдвигается дата.</p>
+      <div class="flow">
+        <div class="step"><span class="n"></span><div><h3>Концепция</h3><p>Аудитория, боли по данным звонков и опросов, ключевое сообщение, механика, этапы, точки касания.</p></div></div>
+        <div class="step"><span class="n"></span><div><h3>Техзадания</h3><p>Лендинг дизайнеру, тексты копирайтеру, картинки и техчасть — в одном формате, без разночтений.</p></div></div>
+        <div class="step"><span class="n"></span><div><h3>Воронка</h3><p>Письма и посты бота по сегментам: анонсы, прогрев, дожим, письмо вдогонку во время эфира.</p></div></div>
+        <div class="step"><span class="n"></span><div><h3>Эфир</h3><p>Сценарий презентации, дека спикера, гайды участнику и спикеру, лид-магниты за регистрацию и за заказ.</p></div></div>
+        <div class="step"><span class="n"></span><div><h3>После эфира</h3><p>Техзадание монтажёру по хронологии, разбор записи, сверка цифр и обещаний с тем, что реально прозвучало.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="rail">
+    <div class="tag">Система</div>
+    <div class="stack">
+      <h2>Что уже построено и работает</h2>
+      <p class="lead measure">Не эксперименты с нейросетями, а действующий контур, на котором каждую неделю выходит вебинар.</p>
+      <div class="figs">
+        <div class="fig"><div class="v">16</div><div class="k">ИИ-агентов под роли: стратег, копирайтер, аналитик, редактор, монтажёр</div></div>
+        <div class="fig"><div class="v">21</div><div class="k">сценарий под повторяющиеся задачи запуска</div></div>
+        <div class="fig"><div class="v">34</div><div class="k">скрипта автоматизации: выгрузка, вёрстка, доступы, проверка текста</div></div>
+        <div class="fig"><div class="v">1,1 млн</div><div class="k">пользователей в базе, по которой считаю сегменты и конверсии</div></div>
+      </div>
+      <ul style="margin-top:14px">
+        <li><b>Обезличивание документов по 152-ФЗ</b> — одной командой, с обратимой картой ключей: материалы уходят подрядчикам без персональных данных.</li>
+        <li><b>Сборка документов через Google API</b> — концепции, техзадания и рассылки собираются сразу в готовом виде и с открытым доступом на редактирование.</li>
+        <li><b>Проверка текста по редполитике</b> — автоматический прогон перед сдачей: числа, заголовки, разговорные обороты.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="rail">
+    <div class="tag">Опыт</div>
+    <div class="stack">
+      <div class="job">
+        <div class="job-head">
+          <h3>Проджект-менеджер запусков</h3>
+          <span class="job-when">Онлайн-школа по внедрению ИТ и ИИ · <span class="todo">период работы</span></span>
+        </div>
+        <ul>
+          <li><b>Вебинар каждую неделю</b> — без пропусков: концепция, страница, воронка, эфир, разбор записи.</li>
+          <li><b>Интенсивы раз в несколько месяцев и акции к датам</b> — от идеи до готовых материалов на руках у команды.</li>
+          <li><b>Работа со спикерами</b> — брифинг, сценарий эфира, дека, разбор после: спикер получает готовый материал, а не просьбу «придумай что-нибудь».</li>
+          <li><b>Аналитика на данных, а не на ощущениях</b> — сегменты, конверсии и портреты аудитории считаю запросами к базе и сверяю вторым источником.</li>
+          <li><span class="todo">сюда — 2-3 результата цифрами: выручка запуска, рост конверсии, экономия на подрядчиках</span></li>
+        </ul>
+      </div>
+      <div class="todo" style="display:block;padding:14px 16px;line-height:1.5">Блок предыдущего опыта и образования — нужна фактура</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="rail">
+    <div class="tag">Инструменты</div>
+    <div class="stack">
+      <h2>С чем работаю руками</h2>
+      <div class="stack-group">
+        <div class="lbl">ИИ и автоматизация</div>
+        <div class="chips">
+          <span class="chip on">Claude Code</span><span class="chip on">ИИ-агенты и сценарии</span><span class="chip">GPT</span><span class="chip">DeepSeek</span><span class="chip">Perplexity</span><span class="chip">генерация изображений</span><span class="chip">Whisper</span>
+        </div>
+      </div>
+      <div class="stack-group">
+        <div class="lbl">Данные и аналитика</div>
+        <div class="chips">
+          <span class="chip">SQL · PostgreSQL</span><span class="chip">Python</span><span class="chip">выгрузки и отчёты</span><span class="chip">сквозная аналитика запусков</span>
+        </div>
+      </div>
+      <div class="stack-group">
+        <div class="lbl">Запуски и продакшн</div>
+        <div class="chips">
+          <span class="chip">лендинги и техзадания</span><span class="chip">почтовые рассылки</span><span class="chip">Telegram-боты</span><span class="chip">Google Workspace</span><span class="chip">Figma</span><span class="chip">Tilda</span><span class="chip">Notion</span><span class="chip">Kinescope</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="rail">
+    <div class="tag">Контакты</div>
+    <div class="contact">
+      <h2>Расскажите, что запускаете</h2>
+      <p class="lead" style="max-width:54ch">Отвечу в течение дня. Если задача подходит — пришлю план работ и сроки до начала, без предварительной оплаты.</p>
+      <div class="lines">
+        <div class="line"><span class="k">Telegram</span><span><span class="todo">@ник для связи</span></span></div>
+        <div class="line"><span class="k">Почта</span><span><span class="todo">какую почту указываем</span></span></div>
+        <div class="line"><span class="k">Город</span><span><span class="todo">город и часовой пояс</span></span></div>
+        <div class="line"><span class="k">Формат</span><span>Проектная работа и консалтинг, удалённо</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Ольга Хайдукова · продюсер запусков</span>
+  <span>Обновлено в августе 2026</span>
+</footer>
+
+</div>
+</body>
+</html>
