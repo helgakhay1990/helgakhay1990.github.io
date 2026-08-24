@@ -138,9 +138,8 @@ h1{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:cla
 @media (max-width:620px){.step{grid-template-columns:1fr;gap:6px;padding-left:22px}.step .n{padding-top:0}}
 
 /* ── система: 4 цифры ── */
-.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 26px}
-@media (max-width:900px){.grid-4{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:480px){.grid-4{grid-template-columns:1fr}}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 30px}
+@media (max-width:760px){.grid-3{grid-template-columns:1fr}}
 .fig .v{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(30px,3.6vw,42px);letter-spacing:-.04em;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
 .fig .k{font-size:15px;color:var(--ink-soft);margin-top:11px;line-height:1.45}
 
@@ -270,11 +269,10 @@ footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5p
     <h2>Что уже построено и работает</h2>
     <p class="sub">Не эксперименты с нейросетями, а действующий контур, на котором каждую неделю выходит вебинар.</p>
   </div>
-  <div class="grid-4">
+  <div class="grid-3">
     <div class="fig"><div class="v">16</div><div class="k">ИИ-агентов под роли: стратег, копирайтер, аналитик, редактор, монтажёр</div></div>
     <div class="fig"><div class="v">21</div><div class="k">сценарий под повторяющиеся задачи запуска</div></div>
     <div class="fig"><div class="v">34</div><div class="k">скрипта автоматизации: выгрузка, вёрстка, доступы, проверка текста</div></div>
-    <div class="fig"><div class="v">1,1 млн</div><div class="k">пользователей в базе, по которой считаю сегменты и конверсии</div></div>
   </div>
   <ul style="margin-top:38px;max-width:74ch">
     <li><b>Обезличивание документов по 152-ФЗ</b> — одной командой, с обратимой картой ключей: материалы уходят подрядчикам без персональных данных.</li>
