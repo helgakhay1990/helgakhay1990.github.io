@@ -1,388 +1,379 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ольга Хайдукова</title>
-  <meta name="description" content="Продюсер запусков онлайн-образования. Веду запуски под ключ и строю под них ИИ-автоматизацию. Проектная работа и консалтинг.">
-  <meta name="robots" content="noindex,nofollow,noarchive">
-  <meta name="color-scheme" content="light dark">
-  <meta property="og:type" content="profile">
-  <meta property="og:title" content="Ольга Хайдукова — продюсер запусков">
-  <meta property="og:description" content="Запуски онлайн-образования под ключ и ИИ-автоматизация процессов. Проектная работа.">
-  <meta property="og:locale" content="ru_RU">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230E6B62'/><text x='16' y='23' font-size='19' font-family='Georgia,serif' fill='%23EFF2F1' text-anchor='middle'>О</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-  <style>
-    html{-webkit-text-size-adjust:100%}
-    *{margin:0}
-    img,svg{display:block;max-width:100%}
-  </style>
-</head>
-<body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ольга Хайдукова</title>
+<meta name="description" content="Продюсер запусков онлайн-образования. Веду запуски под ключ и строю под них ИИ-автоматизацию. Проектная работа и консалтинг.">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Ольга Хайдукова — продюсер запусков">
+<meta property="og:description" content="Запуски онлайн-образования под ключ и ИИ-автоматизация процессов. Проектная работа.">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%234FD1B8'/><text x='16' y='23' font-size='18' font-family='Georgia,serif' fill='%230B1211' text-anchor='middle'>О</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
+/* ── тёмная база: основной режим ── */
 :root{
-  --paper:#EFF2F1;
-  --raised:#F9FBFA;
-  --ink:#141D1C;
-  --ink-soft:#48544F;
-  --ink-faint:#78847F;
-  --rule:#D5DBD8;
-  --rule-soft:#E3E8E5;
-  --accent:#0E6B62;
-  --accent-ink:#0A544D;
-  --accent-wash:rgba(14,107,98,.08);
-  --ochre:#9C6714;
-  --todo-bg:rgba(156,103,20,.10);
-  --todo-line:rgba(156,103,20,.45);
-  --shadow:0 1px 2px rgba(20,29,28,.05), 0 8px 24px -16px rgba(20,29,28,.28);
+  --bg:#0A1110;
+  --raised:#111A18;
+  --raised-2:#16211F;
+  --ink:#EDF2F0;
+  --ink-soft:#9BA9A4;
+  --ink-faint:#6A7873;
+  --rule:#1E2A27;
+  --rule-soft:#17211F;
+  --accent:#4FD1B8;
+  --accent-deep:#2E9A86;
+  --accent-wash:rgba(79,209,184,.10);
+  --num:#E9B65C;
+  --todo-bg:rgba(233,182,92,.13);
+  --todo-line:rgba(233,182,92,.5);
+  --halo:radial-gradient(1100px 480px at 18% -8%, rgba(79,209,184,.14), transparent 62%);
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --paper:#0E1615;
-    --raised:#161F1D;
-    --ink:#E7EDEA;
-    --ink-soft:#A2AEA9;
-    --ink-faint:#75817C;
-    --rule:#27322F;
-    --rule-soft:#1D2624;
-    --accent:#59C2B2;
-    --accent-ink:#7FD4C6;
-    --accent-wash:rgba(89,194,178,.11);
-    --ochre:#D2A253;
-    --todo-bg:rgba(210,162,83,.12);
-    --todo-line:rgba(210,162,83,.45);
-    --shadow:0 1px 2px rgba(0,0,0,.35), 0 8px 24px -16px rgba(0,0,0,.7);
+@media (prefers-color-scheme:light){
+  :root:not([data-theme="dark"]){
+    --bg:#F3F6F5;
+    --raised:#FFFFFF;
+    --raised-2:#FAFCFB;
+    --ink:#0C1413;
+    --ink-soft:#4A5753;
+    --ink-faint:#78857F;
+    --rule:#DDE4E1;
+    --rule-soft:#E8EDEB;
+    --accent:#0B6153;
+    --accent-deep:#084C41;
+    --accent-wash:rgba(11,97,83,.08);
+    --num:#96620F;
+    --todo-bg:rgba(150,98,15,.10);
+    --todo-line:rgba(150,98,15,.45);
+    --halo:radial-gradient(1100px 480px at 18% -8%, rgba(11,97,83,.09), transparent 62%);
   }
 }
-:root[data-theme="dark"]{
-  --paper:#0E1615;
-  --raised:#161F1D;
-  --ink:#E7EDEA;
-  --ink-soft:#A2AEA9;
-  --ink-faint:#75817C;
-  --rule:#27322F;
-  --rule-soft:#1D2624;
-  --accent:#59C2B2;
-  --accent-ink:#7FD4C6;
-  --accent-wash:rgba(89,194,178,.11);
-  --ochre:#D2A253;
-  --todo-bg:rgba(210,162,83,.12);
-  --todo-line:rgba(210,162,83,.45);
-  --shadow:0 1px 2px rgba(0,0,0,.35), 0 8px 24px -16px rgba(0,0,0,.7);
+:root[data-theme="light"]{
+  --bg:#F3F6F5;
+  --raised:#FFFFFF;
+  --raised-2:#FAFCFB;
+  --ink:#0C1413;
+  --ink-soft:#4A5753;
+  --ink-faint:#78857F;
+  --rule:#DDE4E1;
+  --rule-soft:#E8EDEB;
+  --accent:#0B6153;
+  --accent-deep:#084C41;
+  --accent-wash:rgba(11,97,83,.08);
+  --num:#96620F;
+  --todo-bg:rgba(150,98,15,.10);
+  --todo-line:rgba(150,98,15,.45);
+  --halo:radial-gradient(1100px 480px at 18% -8%, rgba(11,97,83,.09), transparent 62%);
 }
 
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
+  background:var(--bg);color:var(--ink);
   font-family:"Golos Text","Helvetica Neue",Arial,sans-serif;
-  font-size:17px;
-  line-height:1.62;
-  -webkit-font-smoothing:antialiased;
+  font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;
+  background-image:var(--halo);background-repeat:no-repeat;
 }
-h1,h2,h3{font-family:Spectral,Georgia,"Times New Roman",serif;font-weight:600;text-wrap:balance;margin:0;line-height:1.18}
-p{margin:0}
-a{color:var(--accent-ink);text-decoration-color:color-mix(in srgb,var(--accent) 40%,transparent);text-underline-offset:3px}
-a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+img,svg{display:block;max-width:100%}
+a{color:var(--accent);text-decoration-color:color-mix(in srgb,var(--accent) 38%,transparent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
 
-.wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 30px}
+.disp{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.eyebrow{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
 
-/* ── рельс: моношрифтовая метка слева, содержимое справа ── */
-.rail{display:grid;grid-template-columns:132px minmax(0,1fr);gap:36px;align-items:start}
-.tag{
-  font-family:"JetBrains Mono",ui-monospace,monospace;
-  font-size:11px;letter-spacing:.13em;text-transform:uppercase;
-  color:var(--ink-faint);padding-top:.55em;white-space:nowrap;
-}
-.tag::before{content:"";display:inline-block;width:14px;height:1px;background:var(--accent);vertical-align:middle;margin-right:9px;opacity:.85}
-@media (max-width:760px){
-  .rail{grid-template-columns:1fr;gap:14px}
-  .tag{padding-top:0}
-}
+section{padding:76px 0;border-top:1px solid var(--rule-soft)}
+.head{display:flex;flex-direction:column;gap:14px;margin-bottom:40px;max-width:64ch}
+h2{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(26px,3.5vw,40px);letter-spacing:-.035em;line-height:1.1;text-wrap:balance}
+.sub{font-size:18px;color:var(--ink-soft)}
 
-section{border-top:1px solid var(--rule-soft);padding:62px 0}
-section:first-of-type{border-top:0}
-.stack{display:flex;flex-direction:column;gap:22px}
-.measure{max-width:62ch}
-h2{font-size:clamp(25px,3.1vw,33px);letter-spacing:-.01em}
-.lead{font-size:19px;color:var(--ink-soft)}
+/* ── первый экран ── */
+header{padding:88px 0 12px}
+h1{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(44px,9vw,104px);letter-spacing:-.05em;line-height:.94;margin-top:20px}
+.role{font-size:clamp(19px,2.4vw,27px);color:var(--ink-soft);margin-top:22px;max-width:26ch;line-height:1.3;font-weight:500}
+.role em{font-style:normal;color:var(--ink)}
+.pitch{margin-top:26px;font-size:18px;color:var(--ink-soft);max-width:56ch}
+.pitch b{color:var(--ink);font-weight:600}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:end}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px;align-items:start}}
 
-/* ── шапка ── */
-header{padding:74px 0 58px}
-.eyebrow{
-  font-family:"JetBrains Mono",ui-monospace,monospace;
-  font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-ink);
-}
-h1{font-size:clamp(42px,7vw,74px);letter-spacing:-.025em;margin:16px 0 0}
-.role{font-size:clamp(20px,2.6vw,25px);font-family:Spectral,Georgia,serif;font-style:italic;color:var(--ink-soft);margin-top:10px}
-.pitch{font-size:20px;line-height:1.58;max-width:60ch;margin-top:26px}
-.pitch b{font-weight:600;color:var(--ink);box-shadow:inset 0 -.42em 0 var(--accent-wash)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--bg);padding:14px 24px;border-radius:3px;text-decoration:none;font-weight:600;font-size:16px;transition:transform .16s ease,filter .16s ease}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn svg{width:15px;height:15px}
+.avail{display:inline-flex;align-items:center;gap:9px;font-size:15px;color:var(--ink-soft)}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 var(--accent-wash);animation:pulse 2.6s ease-out infinite;flex:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--accent-wash)}70%{box-shadow:0 0 0 11px transparent}100%{box-shadow:0 0 0 0 transparent}}
 
-.status{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:34px}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-wash);flex:none}
-.status-txt{font-size:15px;color:var(--ink-soft)}
-.btn{
-  display:inline-flex;align-items:center;gap:9px;
-  background:var(--ink);color:var(--paper);
-  padding:13px 22px;border-radius:2px;text-decoration:none;
-  font-weight:500;font-size:15.5px;transition:transform .15s ease,opacity .15s ease;
-}
-.btn:hover{transform:translateY(-1px);opacity:.9}
-.btn svg{width:14px;height:14px;flex:none}
+/* ── результаты: ровно 3 колонки ── */
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden;margin-top:52px}
+.res{background:var(--raised);padding:26px 22px;display:flex;flex-direction:column;gap:8px}
+.res .v{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(28px,4.4vw,46px);letter-spacing:-.045em;line-height:1;color:var(--num);font-variant-numeric:tabular-nums}
+.res .k{font-size:14.5px;color:var(--ink-soft);line-height:1.45}
+@media (max-width:760px){.results{grid-template-columns:1fr}}
 
-/* ── карточки услуг ── */
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:3px;overflow:hidden}
-.card{background:var(--raised);padding:26px 24px;display:flex;flex-direction:column;gap:11px}
-.card h3{font-size:19.5px}
-.card p{font-size:15.5px;color:var(--ink-soft);line-height:1.55}
-.card .out{
-  font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11px;
-  letter-spacing:.09em;text-transform:uppercase;color:var(--ink-faint);
-  margin-top:auto;padding-top:12px;border-top:1px dashed var(--rule);
-}
+/* ── услуги: строго 2×2 ── */
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+@media (max-width:760px){.grid-2{grid-template-columns:1fr}}
+.card{background:var(--raised);padding:30px 27px;display:flex;flex-direction:column;gap:12px;transition:background .18s ease}
+.card:hover{background:var(--raised-2)}
+.card h3{font-size:21px;font-weight:600;letter-spacing:-.015em}
+.card p{font-size:16px;color:var(--ink-soft);line-height:1.55}
+.card .out{margin-top:auto;padding-top:14px;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
 
-/* ── конвейер этапов ── */
-.flow{display:flex;flex-direction:column;gap:0;counter-reset:step}
-.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--rule-soft);align-items:baseline}
-.step:last-child{border-bottom:0}
-.step .n{
-  counter-increment:step;font-family:"JetBrains Mono",ui-monospace,monospace;
-  font-size:12.5px;color:var(--accent);font-variant-numeric:tabular-nums;
-}
-.step .n::before{content:counter(step,decimal-leading-zero)}
-.step h3{font-size:17.5px;font-family:"Golos Text",sans-serif;font-weight:600;margin-bottom:3px}
-.step p{font-size:15.5px;color:var(--ink-soft);line-height:1.55}
+/* ── конвейер ── */
+.flow{display:flex;flex-direction:column;border-left:2px solid var(--rule);padding-left:0}
+.step{display:grid;grid-template-columns:76px minmax(0,1fr);gap:22px;padding:20px 0 20px 28px;position:relative;align-items:start}
+.step+.step{border-top:1px solid var(--rule-soft)}
+.step::before{content:"";position:absolute;left:-5px;top:30px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.step .n{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;color:var(--accent);padding-top:4px;font-variant-numeric:tabular-nums}
+.step h3{font-size:19px;font-weight:600;margin-bottom:5px;letter-spacing:-.01em}
+.step p{font-size:16px;color:var(--ink-soft);line-height:1.55}
+@media (max-width:620px){.step{grid-template-columns:1fr;gap:6px;padding-left:22px}.step .n{padding-top:0}}
 
-/* ── цифры ── */
-.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:26px 20px;margin-top:6px}
-.fig .v{font-family:Spectral,Georgia,serif;font-size:44px;line-height:1;color:var(--ochre);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.fig .k{font-size:14.5px;color:var(--ink-soft);margin-top:9px;line-height:1.45}
+/* ── система: 4 цифры ── */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 26px}
+@media (max-width:900px){.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.grid-4{grid-template-columns:1fr}}
+.fig .v{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(30px,3.6vw,42px);letter-spacing:-.04em;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.fig .k{font-size:15px;color:var(--ink-soft);margin-top:11px;line-height:1.45}
 
-/* ── опыт ── */
-.job{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
-.job-head{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline}
-.job-head h3{font-size:21px}
-.job-when{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;color:var(--ink-faint);letter-spacing:.05em}
-.yr{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;color:var(--accent);letter-spacing:.03em;font-variant-numeric:tabular-nums;margin-right:10px}
-.prev li{padding-left:0}
-.prev .yr{display:inline-block;min-width:88px}
-.prev li b{font-weight:600}
-ul{margin:0;padding-left:0;list-style:none;display:flex;flex-direction:column;gap:10px}
-li{padding-left:22px;position:relative;font-size:16px;color:var(--ink-soft);line-height:1.55}
-li::before{content:"";position:absolute;left:2px;top:.72em;width:8px;height:1px;background:var(--accent)}
+ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:12px}
+li{padding-left:24px;position:relative;font-size:16.5px;color:var(--ink-soft);line-height:1.55}
+li::before{content:"";position:absolute;left:0;top:.72em;width:11px;height:1px;background:var(--accent)}
 li b{color:var(--ink);font-weight:600}
 
-/* ── стек ── */
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{
-  font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;
-  padding:6px 11px;border:1px solid var(--rule);border-radius:2px;color:var(--ink-soft);background:var(--raised);
-}
-.chip.on{border-color:color-mix(in srgb,var(--accent) 45%,transparent);color:var(--accent-ink);background:var(--accent-wash)}
-.stack-group{display:flex;flex-direction:column;gap:11px}
-.stack-group .lbl{font-size:13px;color:var(--ink-faint);letter-spacing:.02em}
+/* ── опыт: годы слева, контент справа ── */
+.tl{display:flex;flex-direction:column;gap:0}
+.row{display:grid;grid-template-columns:180px minmax(0,1fr);gap:34px;padding:28px 0;border-top:1px solid var(--rule-soft)}
+.row:first-child{border-top:0;padding-top:0}
+.row .when{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;color:var(--accent);letter-spacing:.02em;font-variant-numeric:tabular-nums;padding-top:5px}
+.row h3{font-size:22px;font-weight:600;letter-spacing:-.02em}
+.row .where{font-size:15.5px;color:var(--ink-faint);margin-top:5px}
+.row ul{margin-top:16px}
+@media (max-width:760px){.row{grid-template-columns:1fr;gap:12px}.row .when{padding-top:0}}
 
-/* ── заглушки под фактуру ── */
-.todo{
-  background:var(--todo-bg);border:1px dashed var(--todo-line);border-radius:2px;
-  padding:2px 8px;color:var(--ochre);font-size:.94em;
-  font-family:"JetBrains Mono",ui-monospace,monospace;
-}
+/* ── инструменты ── */
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+@media (max-width:820px){.tools{grid-template-columns:1fr;gap:26px}}
+.tool-lbl{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:14px;padding:7px 13px;border:1px solid var(--rule);border-radius:100px;color:var(--ink-soft);background:var(--raised)}
+.chip.on{border-color:color-mix(in srgb,var(--accent) 45%,transparent);color:var(--accent);background:var(--accent-wash)}
 
 /* ── контакты ── */
-.contact{background:var(--raised);border:1px solid var(--rule);border-radius:3px;padding:34px 30px;display:flex;flex-direction:column;gap:20px;box-shadow:var(--shadow)}
-.contact h2{font-size:clamp(23px,2.8vw,29px)}
-.lines{display:flex;flex-direction:column;gap:12px}
-.line{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:baseline;font-size:16px}
-.line .k{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
-@media (max-width:520px){.line{grid-template-columns:1fr;gap:2px}}
+.contact{background:var(--raised);border:1px solid var(--rule);border-radius:5px;padding:44px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:44px;align-items:start}
+@media (max-width:820px){.contact{grid-template-columns:1fr;gap:30px;padding:32px 26px}}
+.contact h2{font-size:clamp(25px,3vw,34px)}
+.lines{display:flex;flex-direction:column;gap:18px}
+.line{display:flex;flex-direction:column;gap:3px}
+.line .k{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint)}
+.line .v{font-size:17.5px;font-weight:500}
 
-footer{border-top:1px solid var(--rule-soft);padding:26px 0 46px;font-size:13.5px;color:var(--ink-faint);display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+.todo{background:var(--todo-bg);border:1px dashed var(--todo-line);border-radius:3px;padding:2px 9px;color:var(--num);font-size:.93em;font-family:"JetBrains Mono",ui-monospace,monospace}
 
-.reveal{opacity:0;transform:translateY(9px);animation:in .62s cubic-bezier(.2,.7,.3,1) forwards}
-.reveal:nth-child(2){animation-delay:.07s}
-.reveal:nth-child(3){animation-delay:.13s}
-@keyframes in{to{opacity:1;transform:none}}
+footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5px;color:var(--ink-faint);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+
+.up{opacity:0;transform:translateY(14px);animation:up .7s cubic-bezier(.2,.7,.25,1) forwards}
+.d1{animation-delay:.06s}.d2{animation-delay:.13s}.d3{animation-delay:.2s}.d4{animation-delay:.28s}
+@keyframes up{to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){
-  .reveal{animation:none;opacity:1;transform:none}
+  .up{animation:none;opacity:1;transform:none}
+  .pulse{animation:none}
   .btn{transition:none}
+  html{scroll-behavior:auto}
 }
 </style>
-
+</head>
+<body>
 <div class="wrap">
 
 <header>
-  <div class="rail">
-    <div class="tag">Визитка</div>
+  <div class="hero-grid">
     <div>
-      <div class="eyebrow reveal">Продюсер запусков · проектная работа и консалтинг</div>
-      <h1 class="reveal">Ольга Хайдукова</h1>
-      <div class="role reveal">Веду запуски онлайн-образования и строю под них ИИ-автоматизацию</div>
-      <p class="pitch">Отвечаю за то, чтобы запуск состоялся в срок: концепция, лендинг, воронка, эфир, дожим. За три месяца собрала <b>рабочую систему из 16 ИИ-агентов и 21 сценария</b>, которая делает то, что обычно раздают пяти подрядчикам, — и запуски перестали упираться в чужие сроки.</p>
-      <div class="status">
-        <span class="dot" aria-hidden="true"></span>
-        <span class="status-txt">Беру проекты — 15–20 часов в неделю</span>
-        <a class="btn" href="#contact">
-          Обсудить проект
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="eyebrow up">Продюсер запусков · проектная работа</div>
+      <h1 class="up d1">Ольга<br>Хайдукова</h1>
+      <div class="role up d2">Веду запуски онлайн-образования и строю под них <em>ИИ-автоматизацию</em></div>
+    </div>
+    <div class="up d3">
+      <p class="pitch">Отвечаю за то, чтобы запуск состоялся в срок: концепция, лендинг, воронка, эфир, дожим. Собрала рабочую систему из <b>16 ИИ-агентов и 21 сценария</b>, которая делает то, что обычно раздают пяти подрядчикам.</p>
+      <div class="actions">
+        <a class="btn" href="#contact">Обсудить проект
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
+        <span class="avail"><span class="pulse" aria-hidden="true"></span>Свободно 15–20 часов в неделю</span>
       </div>
     </div>
+  </div>
+
+  <div class="results up d4">
+    <div class="res"><div class="v">50+ млн ₽</div><div class="k">продажи самого крупного запуска — эфир с полной воронкой</div></div>
+    <div class="res"><div class="v">4 дня</div><div class="k">от идеи до вебинара в эфире — самый быстрый запуск</div></div>
+    <div class="res"><div class="v">10</div><div class="k">запусков в месяц веду параллельно — обычный объём работы</div></div>
   </div>
 </header>
 
 <section>
-  <div class="rail">
-    <div class="tag">Что беру</div>
-    <div class="stack">
-      <h2>Четыре формата работы</h2>
-      <p class="lead measure">Беру либо запуск целиком, либо отдельный участок, который у команды проседает.</p>
-      <div class="grid2">
-        <div class="card">
-          <h3>Запуск под ключ</h3>
-          <p>От концепции до дожимной воронки: позиционирование, оффер, структура лендинга, программа эфира, письма и посты по сегментам, план касаний.</p>
-          <div class="out">Отдаю пакетом документов</div>
-        </div>
-        <div class="card">
-          <h3>Воронки и тексты</h3>
-          <p>Цепочки писем для почты и бота, анонсы в каналы, дожим до дедлайна. Разложены по сегментам, с вёрсткой и готовые к отправке.</p>
-          <div class="out">Готово к постановке в рассылку</div>
-        </div>
-        <div class="card">
-          <h3>Презентации эфиров</h3>
-          <p>Продающий сценарий вебинара слайд за слайдом и вёрстка деки в фирменном стиле — включая продающую часть, где обычно всё и рассыпается.</p>
-          <div class="out">Google Slides, PDF, PPTX</div>
-        </div>
-        <div class="card">
-          <h3>ИИ-автоматизация процессов</h3>
-          <p>Разбираю рутину отдела на шаги и собираю под неё агентов и сценарии: выгрузка документов, сборка материалов, обезличивание данных, отчёты.</p>
-          <div class="out">Работает без меня после сдачи</div>
-        </div>
-      </div>
+  <div class="head">
+    <div class="eyebrow">Что беру</div>
+    <h2>Четыре формата работы</h2>
+    <p class="sub">Беру либо запуск целиком, либо отдельный участок, который у команды проседает.</p>
+  </div>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Запуск под ключ</h3>
+      <p>От концепции до дожимной воронки: позиционирование, оффер, структура лендинга, программа эфира, письма и посты по сегментам, план касаний.</p>
+      <div class="out">Отдаю пакетом документов</div>
+    </div>
+    <div class="card">
+      <h3>Воронки и тексты</h3>
+      <p>Цепочки писем для почты и бота, анонсы в каналы, дожим до дедлайна. Разложены по сегментам, свёрстаны и готовы к отправке.</p>
+      <div class="out">Готово к постановке в рассылку</div>
+    </div>
+    <div class="card">
+      <h3>Презентации эфиров</h3>
+      <p>Продающий сценарий вебинара слайд за слайдом и вёрстка деки в фирменном стиле — включая продающую часть, где обычно всё и рассыпается.</p>
+      <div class="out">Google Slides, PDF, PPTX</div>
+    </div>
+    <div class="card">
+      <h3>ИИ-автоматизация процессов</h3>
+      <p>Разбираю рутину отдела на шаги и собираю под неё агентов и сценарии: выгрузка документов, сборка материалов, обезличивание данных, отчёты.</p>
+      <div class="out">Работает без меня после сдачи</div>
     </div>
   </div>
 </section>
 
 <section>
-  <div class="rail">
-    <div class="tag">Как устроено</div>
-    <div class="stack">
-      <h2>Запуск идёт по конвейеру, а не по переписке</h2>
-      <p class="lead measure">Каждый этап — отдельный сценарий с проверкой на выходе. Порядок жёсткий: следующий шаг забирает результат предыдущего, поэтому запуск не рассыпается, когда сдвигается дата.</p>
-      <div class="flow">
-        <div class="step"><span class="n"></span><div><h3>Концепция</h3><p>Аудитория, боли по данным звонков и опросов, ключевое сообщение, механика, этапы, точки касания.</p></div></div>
-        <div class="step"><span class="n"></span><div><h3>Техзадания</h3><p>Лендинг дизайнеру, тексты копирайтеру, картинки и техчасть — в одном формате, без разночтений.</p></div></div>
-        <div class="step"><span class="n"></span><div><h3>Воронка</h3><p>Письма и посты бота по сегментам: анонсы, прогрев, дожим, письмо вдогонку во время эфира.</p></div></div>
-        <div class="step"><span class="n"></span><div><h3>Эфир</h3><p>Сценарий презентации, дека спикера, гайды участнику и спикеру, лид-магниты за регистрацию и за заказ.</p></div></div>
-        <div class="step"><span class="n"></span><div><h3>После эфира</h3><p>Техзадание монтажёру по хронологии, разбор записи, сверка цифр и обещаний с тем, что реально прозвучало.</p></div></div>
-      </div>
-    </div>
+  <div class="head">
+    <div class="eyebrow">Как устроено</div>
+    <h2>Запуск идёт по конвейеру, а не по переписке</h2>
+    <p class="sub">Каждый этап — отдельный сценарий с проверкой на выходе. Порядок жёсткий: следующий шаг забирает результат предыдущего, поэтому запуск не рассыпается, когда сдвигается дата.</p>
+  </div>
+  <div class="flow">
+    <div class="step"><div class="n">01</div><div><h3>Концепция</h3><p>Аудитория, боли по данным звонков и опросов, ключевое сообщение, механика, этапы, точки касания.</p></div></div>
+    <div class="step"><div class="n">02</div><div><h3>Техзадания</h3><p>Лендинг дизайнеру, тексты копирайтеру, картинки и техчасть — в одном формате, без разночтений.</p></div></div>
+    <div class="step"><div class="n">03</div><div><h3>Воронка</h3><p>Письма и посты бота по сегментам: анонсы, прогрев, дожим, письмо вдогонку во время эфира.</p></div></div>
+    <div class="step"><div class="n">04</div><div><h3>Эфир</h3><p>Сценарий презентации, дека спикера, гайды участнику и спикеру, лид-магниты за регистрацию и за заказ.</p></div></div>
+    <div class="step"><div class="n">05</div><div><h3>После эфира</h3><p>Техзадание монтажёру по хронологии, разбор записи, сверка цифр и обещаний с тем, что реально прозвучало.</p></div></div>
   </div>
 </section>
 
 <section>
-  <div class="rail">
-    <div class="tag">Система</div>
-    <div class="stack">
-      <h2>Что уже построено и работает</h2>
-      <p class="lead measure">Не эксперименты с нейросетями, а действующий контур, на котором каждую неделю выходит вебинар.</p>
-      <div class="figs">
-        <div class="fig"><div class="v">16</div><div class="k">ИИ-агентов под роли: стратег, копирайтер, аналитик, редактор, монтажёр</div></div>
-        <div class="fig"><div class="v">21</div><div class="k">сценарий под повторяющиеся задачи запуска</div></div>
-        <div class="fig"><div class="v">34</div><div class="k">скрипта автоматизации: выгрузка, вёрстка, доступы, проверка текста</div></div>
-        <div class="fig"><div class="v">1,1 млн</div><div class="k">пользователей в базе, по которой считаю сегменты и конверсии</div></div>
-      </div>
-      <ul style="margin-top:14px">
-        <li><b>Обезличивание документов по 152-ФЗ</b> — одной командой, с обратимой картой ключей: материалы уходят подрядчикам без персональных данных.</li>
-        <li><b>Сборка документов через Google API</b> — концепции, техзадания и рассылки собираются сразу в готовом виде и с открытым доступом на редактирование.</li>
-        <li><b>Проверка текста по редполитике</b> — автоматический прогон перед сдачей: числа, заголовки, разговорные обороты.</li>
-      </ul>
-    </div>
+  <div class="head">
+    <div class="eyebrow">Система</div>
+    <h2>Что уже построено и работает</h2>
+    <p class="sub">Не эксперименты с нейросетями, а действующий контур, на котором каждую неделю выходит вебинар.</p>
   </div>
+  <div class="grid-4">
+    <div class="fig"><div class="v">16</div><div class="k">ИИ-агентов под роли: стратег, копирайтер, аналитик, редактор, монтажёр</div></div>
+    <div class="fig"><div class="v">21</div><div class="k">сценарий под повторяющиеся задачи запуска</div></div>
+    <div class="fig"><div class="v">34</div><div class="k">скрипта автоматизации: выгрузка, вёрстка, доступы, проверка текста</div></div>
+    <div class="fig"><div class="v">1,1 млн</div><div class="k">пользователей в базе, по которой считаю сегменты и конверсии</div></div>
+  </div>
+  <ul style="margin-top:38px;max-width:74ch">
+    <li><b>Обезличивание документов по 152-ФЗ</b> — одной командой, с обратимой картой ключей: материалы уходят подрядчикам без персональных данных.</li>
+    <li><b>Сборка документов через Google API</b> — концепции, техзадания и рассылки собираются сразу в готовом виде и с открытым доступом на редактирование.</li>
+    <li><b>Проверка текста по редполитике</b> — автоматический прогон перед сдачей: числа, заголовки, разговорные обороты.</li>
+  </ul>
 </section>
 
 <section>
-  <div class="rail">
-    <div class="tag">Опыт</div>
-    <div class="stack">
-      <div class="job">
-        <div class="job-head">
-          <h3>Проджект-менеджер запусков</h3>
-          <span class="job-when">Онлайн-школа по внедрению ИТ и ИИ · с 2022 года</span>
-        </div>
+  <div class="head">
+    <div class="eyebrow">Опыт</div>
+    <h2>Путь</h2>
+  </div>
+  <div class="tl">
+    <div class="row">
+      <div class="when">2022 — сейчас</div>
+      <div>
+        <h3>Проджект-менеджер запусков</h3>
+        <div class="where">Онлайн-школа по внедрению ИТ и ИИ</div>
         <ul>
           <li><b>Вебинар каждую неделю</b> — без пропусков: концепция, страница, воронка, эфир, разбор записи.</li>
           <li><b>Интенсивы раз в несколько месяцев и акции к датам</b> — от идеи до готовых материалов на руках у команды.</li>
           <li><b>Работа со спикерами</b> — брифинг, сценарий эфира, дека, разбор после: спикер получает готовый материал, а не просьбу «придумай что-нибудь».</li>
           <li><b>Аналитика на данных, а не на ощущениях</b> — сегменты, конверсии и портреты аудитории считаю запросами к базе и сверяю вторым источником.</li>
-          <li><span class="todo">сюда — 2-3 результата цифрами: выручка запуска, рост конверсии, экономия на подрядчиках</span></li>
         </ul>
       </div>
-      <div class="job">
-        <div class="job-head">
-          <h3>Образование</h3>
-          <span class="job-when">Высшее</span>
-        </div>
-        <ul><li>Экономист — Московский государственный университет природообустройства (МГУП)</li></ul>
+    </div>
+    <div class="row">
+      <div class="when">2015 — 2019</div>
+      <div>
+        <h3>Руководитель офиса</h3>
+        <div class="where">Турагентство</div>
+        <ul><li>Работа офиса и сотрудников, выполнение плана продаж, отношения с туроператорами, разбор сложных ситуаций с клиентами.</li></ul>
       </div>
-      <div class="job">
-        <div class="job-head">
-          <h3>До этого</h3>
-          <span class="job-when">2005 — 2019</span>
-        </div>
-        <ul class="prev">
-          <li><span class="yr">2015–2019</span><b>Руководитель офиса</b>, турагентство. Работа офиса и сотрудников, выполнение плана продаж, отношения с туроператорами, разбор сложных ситуаций с клиентами</li>
-          <li><span class="yr">2007–2015</span>Турагентство. Подбор и продажа туров, ведение клиента от первой заявки до возвращения из поездки</li>
-          <li><span class="yr">2005–2007</span>Продавец-консультант, сеть магазинов Zara</li>
-        </ul>
+    </div>
+    <div class="row">
+      <div class="when">2007 — 2015</div>
+      <div>
+        <h3>Менеджер по туризму</h3>
+        <div class="where">Турагентство</div>
+        <ul><li>Подбор и продажа туров, ведение клиента от первой заявки до возвращения из поездки.</li></ul>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">2005 — 2007</div>
+      <div>
+        <h3>Продавец-консультант</h3>
+        <div class="where">Сеть магазинов Zara</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Образование</div>
+      <div>
+        <h3>Экономист</h3>
+        <div class="where">Московский государственный университет природообустройства (МГУП)</div>
       </div>
     </div>
   </div>
 </section>
 
 <section>
-  <div class="rail">
-    <div class="tag">Инструменты</div>
-    <div class="stack">
-      <h2>С чем работаю руками</h2>
-      <div class="stack-group">
-        <div class="lbl">ИИ и автоматизация</div>
-        <div class="chips">
-          <span class="chip on">Claude Code</span><span class="chip on">ИИ-агенты и сценарии</span><span class="chip">GPT</span><span class="chip">DeepSeek</span><span class="chip">Perplexity</span><span class="chip">генерация изображений</span><span class="chip">Whisper</span>
-        </div>
+  <div class="head">
+    <div class="eyebrow">Инструменты</div>
+    <h2>С чем работаю руками</h2>
+  </div>
+  <div class="tools">
+    <div>
+      <div class="tool-lbl">ИИ и автоматизация</div>
+      <div class="chips">
+        <span class="chip on">Claude Code</span><span class="chip on">ИИ-агенты и сценарии</span><span class="chip">GPT</span><span class="chip">DeepSeek</span><span class="chip">Perplexity</span><span class="chip">генерация изображений</span><span class="chip">Whisper</span>
       </div>
-      <div class="stack-group">
-        <div class="lbl">Данные и аналитика</div>
-        <div class="chips">
-          <span class="chip">SQL · PostgreSQL</span><span class="chip">Python</span><span class="chip">выгрузки и отчёты</span><span class="chip">сквозная аналитика запусков</span>
-        </div>
+    </div>
+    <div>
+      <div class="tool-lbl">Данные и аналитика</div>
+      <div class="chips">
+        <span class="chip">SQL · PostgreSQL</span><span class="chip">Python</span><span class="chip">выгрузки и отчёты</span><span class="chip">сквозная аналитика</span>
       </div>
-      <div class="stack-group">
-        <div class="lbl">Запуски и продакшн</div>
-        <div class="chips">
-          <span class="chip">лендинги и техзадания</span><span class="chip">почтовые рассылки</span><span class="chip">Telegram-боты</span><span class="chip">Google Workspace</span><span class="chip">Figma</span><span class="chip">Tilda</span><span class="chip">Notion</span><span class="chip">Kinescope</span>
-        </div>
+    </div>
+    <div>
+      <div class="tool-lbl">Запуски и продакшн</div>
+      <div class="chips">
+        <span class="chip">лендинги и техзадания</span><span class="chip">рассылки</span><span class="chip">Telegram-боты</span><span class="chip">Google Workspace</span><span class="chip">Figma</span><span class="chip">Tilda</span><span class="chip">Notion</span><span class="chip">Kinescope</span>
       </div>
     </div>
   </div>
 </section>
 
 <section id="contact">
-  <div class="rail">
-    <div class="tag">Контакты</div>
-    <div class="contact">
+  <div class="contact">
+    <div>
+      <div class="eyebrow" style="margin-bottom:14px">Контакты</div>
       <h2>Расскажите, что запускаете</h2>
-      <p class="lead" style="max-width:54ch">Отвечу в течение дня. Если задача подходит — пришлю план работ и сроки до начала, без предварительной оплаты.</p>
-      <div class="lines">
-        <div class="line"><span class="k">Telegram</span><a href="https://t.me/olyakhay85">@olyakhay85</a></div>
-        <div class="line"><span class="k">Почта</span><a href="mailto:crombie170685@gmail.com">crombie170685@gmail.com</a></div>
-        <div class="line"><span class="k">Город</span><span>Москва, UTC+3</span></div>
-        <div class="line"><span class="k">Формат</span><span>Проектная работа и консалтинг, удалённо</span></div>
-      </div>
+      <p class="sub" style="margin-top:16px;max-width:44ch">Отвечу в течение дня. Если задача подходит — пришлю план работ и сроки до начала, без предварительной оплаты.</p>
+    </div>
+    <div class="lines">
+      <div class="line"><span class="k">Telegram</span><a class="v" href="https://t.me/olyakhay85">@olyakhay85</a></div>
+      <div class="line"><span class="k">Почта</span><a class="v" href="mailto:crombie170685@gmail.com">crombie170685@gmail.com</a></div>
+      <div class="line"><span class="k">Город</span><span class="v">Москва, UTC+3</span></div>
+      <div class="line"><span class="k">Формат</span><span class="v">Проекты и консалтинг, удалённо</span></div>
     </div>
   </div>
 </section>
