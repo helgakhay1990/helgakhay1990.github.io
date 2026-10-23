@@ -4,19 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ольга Хайдукова</title>
-<meta name="description" content="Продюсер запусков онлайн-образования. Веду запуски под ключ и строю под них ИИ-автоматизацию. Проектная работа и консалтинг.">
-<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="description" content="Ольга Хайдукова — продюсер запусков онлайн-образования. Продюсирование вебинаров и экспертов, консалтинг по запускам и внедрению ИИ, продающие презентации.">
 <meta name="color-scheme" content="dark light">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Ольга Хайдукова — продюсер запусков">
-<meta property="og:description" content="Запуски онлайн-образования под ключ и ИИ-автоматизация процессов. Проектная работа.">
+<meta property="og:description" content="Продюсирование, консалтинг и презентации для онлайн-школ, экспертов и малого бизнеса.">
+<meta property="og:image" content="https://helgakhay1990.github.io/2026-10_olga-portret_photo.jpg">
 <meta property="og:locale" content="ru_RU">
+<link rel="canonical" href="https://helgakhay1990.github.io/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%234FD1B8'/><text x='16' y='23' font-size='18' font-family='Georgia,serif' fill='%230B1211' text-anchor='middle'>О</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600&family=Golos+Text:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* ── тёмная база: основной режим ── */
+/* ── темная база: основной режим ── */
 :root{
   --bg:#0A1110;
   --raised:#111A18;
@@ -84,26 +85,28 @@ a{color:var(--accent);text-decoration-color:color-mix(in srgb,var(--accent) 38%,
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
 
 .wrap{max-width:1120px;margin:0 auto;padding:0 30px}
-.disp{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
-.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+@media (max-width:620px){.wrap{padding:0 16px}}
 .eyebrow{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
 
 section{padding:76px 0;border-top:1px solid var(--rule-soft)}
-.head{display:flex;flex-direction:column;gap:14px;margin-bottom:40px;max-width:64ch}
+.head{display:flex;flex-direction:column;gap:14px;margin-bottom:40px;max-width:66ch}
 h2{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(26px,3.5vw,40px);letter-spacing:-.035em;line-height:1.1;text-wrap:balance}
 .sub{font-size:18px;color:var(--ink-soft)}
 
 /* ── первый экран ── */
-header{padding:88px 0 12px}
-h1{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(38px,6.4vw,72px);letter-spacing:-.045em;line-height:.98;margin-top:20px;overflow-wrap:break-word}
-.role{font-size:clamp(19px,2.4vw,27px);color:var(--ink-soft);margin-top:22px;max-width:26ch;line-height:1.3;font-weight:500}
+header{padding:80px 0 12px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}}
+.who{display:flex;gap:26px;align-items:center;margin-top:22px}
+.photo{width:132px;height:132px;border-radius:50%;object-fit:cover;object-position:50% 30%;flex:none;border:1px solid var(--rule);background:var(--raised)}
+h1{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(34px,5.4vw,64px);letter-spacing:-.045em;line-height:.98;overflow-wrap:break-word}
+@media (max-width:520px){.who{flex-direction:column;align-items:flex-start;gap:18px}.photo{width:108px;height:108px}}
+.role{font-size:clamp(19px,2.3vw,26px);color:var(--ink-soft);margin-top:24px;max-width:30ch;line-height:1.3;font-weight:500}
 .role em{font-style:normal;color:var(--ink)}
-.pitch{margin-top:26px;font-size:18px;color:var(--ink-soft);max-width:56ch}
+.pitch{font-size:18px;color:var(--ink-soft);max-width:56ch}
 .pitch b{color:var(--ink);font-weight:600}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:end}
-@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px;align-items:start}}
 
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px;align-items:center}
+.actions{display:flex;flex-wrap:wrap;gap:12px 18px;margin-top:30px;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--bg);padding:14px 24px;border-radius:3px;text-decoration:none;font-weight:600;font-size:16px;transition:transform .16s ease,filter .16s ease}
 .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
 .btn svg{width:15px;height:15px}
@@ -112,33 +115,68 @@ h1{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:cla
 @keyframes pulse{0%{box-shadow:0 0 0 0 var(--accent-wash)}70%{box-shadow:0 0 0 11px transparent}100%{box-shadow:0 0 0 0 transparent}}
 
 /* ── результаты: ровно 3 колонки ── */
-.results{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden;margin-top:52px}
+.results{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden;margin-top:56px}
 .res{background:var(--raised);padding:26px 22px;display:flex;flex-direction:column;gap:8px}
 .res .v{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(28px,4.4vw,46px);letter-spacing:-.045em;line-height:1;color:var(--num);font-variant-numeric:tabular-nums}
 .res .k{font-size:14.5px;color:var(--ink-soft);line-height:1.45}
 @media (max-width:760px){.results{grid-template-columns:1fr}}
 
-/* ── услуги: строго 2×2 ── */
-.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
-@media (max-width:760px){.grid-2{grid-template-columns:1fr}}
-.card{background:var(--raised);padding:30px 27px;display:flex;flex-direction:column;gap:12px;transition:background .18s ease}
-.card:hover{background:var(--raised-2)}
-.card h3{font-size:21px;font-weight:600;letter-spacing:-.015em}
-.card p{font-size:16px;color:var(--ink-soft);line-height:1.55}
-.card .out{margin-top:auto;padding-top:14px;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
+/* ── услуги: ровно 3 колонки ── */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+@media (max-width:980px){.svc{grid-template-columns:1fr}}
+.svc-card{background:var(--raised);padding:30px 26px;display:flex;flex-direction:column;gap:14px}
+.svc-card .num{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;color:var(--accent);letter-spacing:.1em}
+.svc-card h3{font-family:Unbounded,"Trebuchet MS",sans-serif;font-size:22px;font-weight:600;letter-spacing:-.03em;line-height:1.15}
+.svc-card .lead{font-size:16px;color:var(--ink-soft);line-height:1.55}
+.offers{display:flex;flex-direction:column;border-top:1px solid var(--rule-soft);margin-top:4px}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;padding:14px 0;border-bottom:1px solid var(--rule-soft)}
+.offer b{font-size:15.5px;font-weight:600;line-height:1.35}
+.offer span{font-size:14px;color:var(--ink-faint);line-height:1.45;grid-column:1}
+.offer .price{grid-column:2;grid-row:1 / span 2;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13.5px;color:var(--num);white-space:nowrap;padding-top:2px;text-align:right}
+.for{margin-top:auto;padding-top:10px;font-size:13.5px;color:var(--ink-faint);line-height:1.5}
+.for b{color:var(--ink-soft);font-weight:500}
+.note{margin-top:22px;font-size:15px;color:var(--ink-faint);max-width:72ch}
 
-/* ── конвейер ── */
-.flow{display:flex;flex-direction:column;border-left:2px solid var(--rule);padding-left:0}
-.step{display:grid;grid-template-columns:76px minmax(0,1fr);gap:22px;padding:20px 0 20px 28px;position:relative;align-items:start}
-.step+.step{border-top:1px solid var(--rule-soft)}
-.step::before{content:"";position:absolute;left:-5px;top:30px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
-.step .n{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;color:var(--accent);padding-top:4px;font-variant-numeric:tabular-nums}
-.step h3{font-size:19px;font-weight:600;margin-bottom:5px;letter-spacing:-.01em}
-.step p{font-size:16px;color:var(--ink-soft);line-height:1.55}
-@media (max-width:620px){.step{grid-template-columns:1fr;gap:6px;padding-left:22px}.step .n{padding-top:0}}
+/* ── кейсы ── */
+.cases{display:flex;flex-direction:column;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.case{background:var(--raised);display:grid;grid-template-columns:240px minmax(0,1fr);gap:34px;padding:32px 30px}
+@media (max-width:820px){.case{grid-template-columns:1fr;gap:18px;padding:26px 20px}}
+.case .big{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(28px,3.4vw,38px);letter-spacing:-.04em;line-height:1.05;color:var(--num);font-variant-numeric:tabular-nums}
+.case .cap{font-size:14px;color:var(--ink-soft);margin-top:10px;line-height:1.45}
+.case .tag{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.case h3{font-size:21px;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.case dl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px 18px;margin-top:16px}
+@media (max-width:520px){.case dl{grid-template-columns:1fr;gap:2px}.case dd{margin-bottom:10px}}
+.case dt{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint);padding-top:4px}
+.case dd{margin:0;font-size:16px;color:var(--ink-soft);line-height:1.55}
+.case dd b{color:var(--ink);font-weight:600}
 
-/* ── система: 4 цифры ── */
-.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 30px}
+/* ── демо-слайды ── */
+.slides{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:900px){.slides{grid-template-columns:1fr}}
+.slide{aspect-ratio:16/9;border-radius:6px;overflow:hidden;position:relative;padding:7% 7.5%;display:flex;flex-direction:column;container-type:inline-size;color:#F4F1EA;box-shadow:0 1px 0 var(--rule)}
+.slide.s1{background:radial-gradient(120% 90% at 85% 10%,#3A2E6E 0%,#191433 55%,#0F0C20 100%)}
+.slide.s2{background:#F4F1EA;color:#1B1830}
+.slide.s3{background:linear-gradient(135deg,#191433 0%,#2A1F57 100%)}
+.slide .k{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:3.1cqi;letter-spacing:.14em;text-transform:uppercase;opacity:.7}
+.slide .t{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;letter-spacing:-.03em;line-height:1.08}
+.s1 .t{font-size:7.4cqi;margin-top:auto}
+.s1 .m{font-size:3.4cqi;margin-top:4%;opacity:.75}
+.s1 .orb{position:absolute;right:-8%;top:-14%;width:52%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#FFB86B,#E2557A 45%,transparent 70%);opacity:.55;filter:blur(2px)}
+.s2 .t{font-size:5.6cqi;margin-top:3%}
+.s2 ol{list-style:none;padding:0;margin-top:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
+.s2 li{padding:0;font-size:3.2cqi;line-height:1.35;color:#3A3656}
+.s2 li::before{display:none}
+.s2 li b{display:block;font-family:Unbounded,"Trebuchet MS",sans-serif;font-size:7cqi;color:#5B3FD1;margin-bottom:6%;font-weight:600}
+.s3 .t{font-size:5.4cqi;margin-top:3%}
+.s3 .steps{margin-top:auto;display:flex;align-items:flex-end;gap:5%}
+.s3 .old{font-size:4cqi;text-decoration:line-through;opacity:.5}
+.s3 .new{font-family:Unbounded,"Trebuchet MS",sans-serif;font-size:8.6cqi;font-weight:600;color:#FFB86B;letter-spacing:-.04em;line-height:1}
+.s3 .dl{font-size:3.2cqi;opacity:.75;margin-top:3%}
+.slide-cap{font-size:14px;color:var(--ink-faint);margin-top:12px;line-height:1.45}
+
+/* ── система ── */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
 @media (max-width:760px){.grid-3{grid-template-columns:1fr}}
 .fig .v{font-family:Unbounded,"Trebuchet MS",sans-serif;font-weight:600;font-size:clamp(30px,3.6vw,42px);letter-spacing:-.04em;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
 .fig .k{font-size:15px;color:var(--ink-soft);margin-top:11px;line-height:1.45}
@@ -149,13 +187,14 @@ li::before{content:"";position:absolute;left:0;top:.72em;width:11px;height:1px;b
 li b{color:var(--ink);font-weight:600}
 
 /* ── опыт: годы слева, контент справа ── */
-.tl{display:flex;flex-direction:column;gap:0}
+.tl{display:flex;flex-direction:column}
 .row{display:grid;grid-template-columns:180px minmax(0,1fr);gap:34px;padding:28px 0;border-top:1px solid var(--rule-soft)}
 .row:first-child{border-top:0;padding-top:0}
 .row .when{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;color:var(--accent);letter-spacing:.02em;font-variant-numeric:tabular-nums;padding-top:5px}
 .row h3{font-size:22px;font-weight:600;letter-spacing:-.02em}
 .row .where{font-size:15.5px;color:var(--ink-faint);margin-top:5px}
 .row ul{margin-top:16px}
+.row p.d{margin-top:12px;font-size:16.5px;color:var(--ink-soft)}
 @media (max-width:760px){.row{grid-template-columns:1fr;gap:12px}.row .when{padding-top:0}}
 
 /* ── инструменты ── */
@@ -168,14 +207,12 @@ li b{color:var(--ink);font-weight:600}
 
 /* ── контакты ── */
 .contact{background:var(--raised);border:1px solid var(--rule);border-radius:5px;padding:44px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:44px;align-items:start}
-@media (max-width:820px){.contact{grid-template-columns:1fr;gap:30px;padding:32px 26px}}
+@media (max-width:820px){.contact{grid-template-columns:1fr;gap:30px;padding:30px 20px}}
 .contact h2{font-size:clamp(25px,3vw,34px)}
 .lines{display:flex;flex-direction:column;gap:18px}
 .line{display:flex;flex-direction:column;gap:3px}
 .line .k{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint)}
-.line .v{font-size:17.5px;font-weight:500}
-
-.todo{background:var(--todo-bg);border:1px dashed var(--todo-line);border-radius:3px;padding:2px 9px;color:var(--num);font-size:.93em;font-family:"JetBrains Mono",ui-monospace,monospace}
+.line .v{font-size:17.5px;font-weight:500;overflow-wrap:anywhere}
 
 footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5px;color:var(--ink-faint);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 
@@ -196,12 +233,15 @@ footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5p
 <header>
   <div class="hero-grid">
     <div>
-      <div class="eyebrow up">Продюсер запусков · проектная работа</div>
-      <h1 class="up d1">Ольга<br>Хайдукова</h1>
-      <div class="role up d2">Веду запуски онлайн-образования и строю под них <em>ИИ-автоматизацию</em></div>
+      <div class="eyebrow up">Продюсер запусков · проекты и консалтинг</div>
+      <div class="who up d1">
+        <img class="photo" src="2026-10_olga-portret_photo.jpg" alt="Ольга Хайдукова" width="340" height="362">
+        <h1>Ольга<br>Хайдукова</h1>
+      </div>
+      <div class="role up d2">Запускаю вебинары и онлайн-курсы, консультирую по запускам и <em>внедрению ИИ</em>, собираю продающие презентации</div>
     </div>
     <div class="up d3">
-      <p class="pitch">Отвечаю за то, чтобы запуск состоялся в срок: концепция, лендинг, воронка, эфир, дожим. Собрала рабочую систему из <b>16 ИИ-агентов и 21 сценария</b>, которая делает то, что обычно раздают пяти подрядчикам.</p>
+      <p class="pitch">С 2022 года веду запуски в Университете Зерокодер: вебинар каждую неделю, интенсивы и акции к датам. Крупнейший запуск — курс по Perplexity — принес <b>около 60 млн ₽</b>. Под эту работу я собрала систему из <b>16 ИИ-агентов</b>, поэтому запуск доходит от идеи до эфира за 4 дня.</p>
       <div class="actions">
         <a class="btn" href="#contact">Обсудить проект
           <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -212,122 +252,232 @@ footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5p
   </div>
 
   <div class="results up d4">
-    <div class="res"><div class="v">50+ млн ₽</div><div class="k">продажи самого крупного запуска — эфир с полной воронкой</div></div>
+    <div class="res"><div class="v">≈60 млн ₽</div><div class="k">продажи курса по Perplexity за 5 месяцев: 110 900 регистраций на вебинар и 2 193 покупателя</div></div>
     <div class="res"><div class="v">4 дня</div><div class="k">от идеи до вебинара в эфире — самый быстрый запуск</div></div>
-    <div class="res"><div class="v">10</div><div class="k">запусков в месяц веду параллельно — обычный объём работы</div></div>
+    <div class="res"><div class="v">10</div><div class="k">запусков в месяц веду параллельно — обычный объем работы</div></div>
   </div>
 </header>
 
-<section>
+<section id="services">
   <div class="head">
-    <div class="eyebrow">Что беру</div>
-    <h2>Четыре формата работы</h2>
-    <p class="sub">Беру либо запуск целиком, либо отдельный участок, который у команды проседает.</p>
+    <div class="eyebrow">Услуги</div>
+    <h2>Три направления, с которыми можно прийти</h2>
+    <p class="sub">Работаю с онлайн-школами, экспертами и блогерами, а также с малым бизнесом, который продает через вебинары.</p>
   </div>
-  <div class="grid-2">
-    <div class="card">
-      <h3>Запуск под ключ</h3>
-      <p>От концепции до дожимной воронки: позиционирование, оффер, структура лендинга, программа эфира, письма и посты по сегментам, план касаний.</p>
-      <div class="out">Отдаю пакетом документов</div>
+  <div class="svc">
+    <div class="svc-card">
+      <div class="num">01</div>
+      <h3>Продюсирование</h3>
+      <p class="lead">Беру запуск целиком или участок, который проседает у команды. Отвечаю за срок и за то, чтобы все части запуска сходились в один оффер.</p>
+      <div class="offers">
+        <div class="offer"><b>Вебинар под ключ</b><span>Концепция, лендинг, анонсы, воронка писем, подготовка спикера</span><div class="price">от 70 000 ₽</div></div>
+        <div class="offer"><b>Отдельный участок запуска</b><span>Воронка писем для почты и бота, ТЗ на лендинг или серия анонсов</span><div class="price">от 8 000 ₽</div></div>
+        <div class="offer"><b>Продюсирование эксперта</b><span>Упаковка знаний в продукт и первый запуск с продажами</span><div class="price">от 150 000 ₽</div></div>
+      </div>
+      <p class="for"><b>Результат:</b> запуск с готовыми материалами, который проходит по графику.</p>
     </div>
-    <div class="card">
-      <h3>Воронки и тексты</h3>
-      <p>Цепочки писем для почты и бота, анонсы в каналы, дожим до дедлайна. Разложены по сегментам, свёрстаны и готовы к отправке.</p>
-      <div class="out">Готово к постановке в рассылку</div>
+    <div class="svc-card">
+      <div class="num">02</div>
+      <h3>Консалтинг</h3>
+      <p class="lead">Три темы: аудит запуска, где теряются заявки и деньги; внедрение ИИ в маркетинг и запуски; стратегия запуска, которую реализует команда клиента.</p>
+      <div class="offers">
+        <div class="offer"><b>Разовая сессия</b><span>1–2 часа: разбор задачи и рекомендации на созвоне</span><div class="price">от 5 000 ₽</div></div>
+        <div class="offer"><b>Пакет</b><span>Письменный аудит или стратегия плюс созвон по итогам</span><div class="price">от 15 000 ₽</div></div>
+        <div class="offer"><b>Сопровождение</b><span>1–3 месяца: регулярные созвоны и контроль внедрения</span><div class="price">от 40 000 ₽<br>в месяц</div></div>
+      </div>
+      <p class="for"><b>Результат:</b> список решений с приоритетами, который команда берет в работу.</p>
     </div>
-    <div class="card">
-      <h3>Презентации эфиров</h3>
-      <p>Продающий сценарий вебинара слайд за слайдом и вёрстка деки в фирменном стиле — включая продающую часть, где обычно всё и рассыпается.</p>
-      <div class="out">Google Slides, PDF, PPTX</div>
+    <div class="svc-card">
+      <div class="num">03</div>
+      <h3>Презентации</h3>
+      <p class="lead">Продающие презентации для вебинаров: от сценария, который ведет зрителя к офферу, до верстки, которую не стыдно показать в эфире.</p>
+      <div class="offers">
+        <div class="offer"><b>Продающий сценарий вебинара</b><span>Текст слайд за слайдом: от проблемы аудитории до оффера</span><div class="price">от 15 000 ₽</div></div>
+        <div class="offer"><b>Дека спикера под ключ</b><span>Сценарий и верстка в стиле бренда</span><div class="price">от 35 000 ₽</div></div>
+        <div class="offer"><b>Верстка и редизайн</b><span>Готовую презентацию клиента привожу к единому стилю</span><div class="price">от 10 000 ₽</div></div>
+      </div>
+      <p class="for"><b>Результат:</b> Google Slides, PDF или PPTX, готовые к эфиру.</p>
     </div>
-    <div class="card">
-      <h3>ИИ-автоматизация процессов</h3>
-      <p>Разбираю рутину отдела на шаги и собираю под неё агентов и сценарии: выгрузка документов, сборка материалов, обезличивание данных, отчёты.</p>
-      <div class="out">Работает без меня после сдачи</div>
+  </div>
+  <p class="note">Цены указаны как средний ориентир по рынку на октябрь 2026 года. Продюсирование можно оплатить и в формате «фикс плюс процент от выручки запуска». Итоговую стоимость я называю после разбора задачи, потому что она зависит от объема, сроков и того, какие материалы у вас уже есть.</p>
+</section>
+
+<section id="cases">
+  <div class="head">
+    <div class="eyebrow">Результаты</div>
+    <h2>Что получилось на реальных запусках</h2>
+    <p class="sub">Все цифры посчитаны по аналитической базе Зерокодера и сверены вторым способом.</p>
+  </div>
+  <div class="cases">
+    <div class="case">
+      <div><div class="big">≈60 млн ₽</div><div class="cap">продажи за сентябрь 2025 — январь 2026</div></div>
+      <div>
+        <div class="tag">Продюсирование</div>
+        <h3>Запуск курса по Perplexity через вебинарную воронку</h3>
+        <dl>
+          <dt>Задача</dt><dd>Запустить новый курс «Perplexity: от новичка до про» и продать его через бесплатный вебинар.</dd>
+          <dt>Что сделала</dt><dd>Концепция и оффер, вебинарная воронка с анонсами, письмами и ботом, сайт курса от ТЗ до текстов, координация команды и подрядчиков, докрутка по аналитике во время продаж.</dd>
+          <dt>Результат</dt><dd><b>110 900 регистраций</b> на вебинар — крупнейший запуск школы по этому показателю. <b>2 193 покупателя</b> при среднем чеке около 27 300 ₽.</dd>
+        </dl>
+      </div>
     </div>
+    <div class="case">
+      <div><div class="big">2,4% → 4,2%</div><div class="cap">доля платных регистраций на вебинар</div></div>
+      <div>
+        <div class="tag">Аудит запуска</div>
+        <h3>Почему одна правка на лендинге почти удвоила платные регистрации</h3>
+        <dl>
+          <dt>Задача</dt><dd>На вечнозеленом вебинаре по промпт-инжинирингу кнопки регистрации перевели на блок тарифов. Нужно было понять, сработало ли это и на кого.</dd>
+          <dt>Что сделала</dt><dd>Сравнила 3,5 недели до и после правки по базе заказов, проверила результат на статистическую значимость и разложила рост по источникам трафика.</dd>
+          <dt>Результат</dt><dd>Доля платного участия выросла <b>с 2,4% до 4,2%</b>, а бесплатных регистраций при этом не стало меньше. Рост дал Яндекс: <b>с 2,0% до 5,0%</b>. Платный участник покупает основной продукт в 4–10 раз чаще бесплатного.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="case">
+      <div><div class="big">69 заявок</div><div class="cap">за вечер против 2–3 в обычный день</div></div>
+      <div>
+        <div class="tag">Стратегия · воронка</div>
+        <h3>Как одно письмо разбудило спящую базу</h3>
+        <dl>
+          <dt>Задача</dt><dd>Привести на навигационную консультацию тех, кто давно не реагировал на рассылки школы.</dd>
+          <dt>Что сделала</dt><dd>Собрала оффер «30 бесплатных слотов вместо 4 900 ₽», запись в 1 клик и письмо от лица основателя школы.</dd>
+          <dt>Результат</dt><dd><b>69 заявок за вечер</b> при обычных 2–3 в день. <b>34% заявок</b> пришли от людей, которые молчали больше 90 дней, тогда как обычно таких 6%. Спрос обогнал число мест, и лимит слотов сняли.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="case">
+      <div><div class="big">16 агентов</div><div class="cap">ИИ-система под запуски, работает каждую неделю</div></div>
+      <div>
+        <div class="tag">Внедрение ИИ</div>
+        <h3>Система, которая делает работу пяти подрядчиков</h3>
+        <dl>
+          <dt>Задача</dt><dd>Выпускать вебинар каждую неделю, не раздувая команду и не теряя качества материалов.</dd>
+          <dt>Что сделала</dt><dd>Разложила запуск на шаги и собрала под них 16 ИИ-агентов, 20+ сценариев и 30+ скриптов: концепции, ТЗ, рассылки, презентации, лид-магниты, разбор записей эфиров, обезличивание данных по 152-ФЗ.</dd>
+          <dt>Результат</dt><dd>Самый быстрый запуск занял <b>4 дня</b> от идеи до эфира. Параллельно в работе находится до <b>10 запусков в месяц</b>.</dd>
+        </dl>
+      </div>
+    </div>
+    <div class="case">
+      <div><div class="big">85 слайдов</div><div class="cap">дека закрывающего вебинара интенсива</div></div>
+      <div>
+        <div class="tag">Презентации</div>
+        <h3>Деки спикеров для эфиров и интенсивов</h3>
+        <dl>
+          <dt>Задача</dt><dd>Дать спикеру готовую деку, в которой контентная часть естественно подводит к продаже.</dd>
+          <dt>Что сделала</dt><dd>Сценарии и верстка дек на 63–85 слайдов: истории студентов, программа, подача цены в 3 шага, безопасная зона под окно трансляции.</dd>
+          <dt>Результат</dt><dd>Спикер приходит на эфир с готовым материалом, а не с просьбой «придумай что-нибудь».</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="slides">
+  <div class="head">
+    <div class="eyebrow">Презентации · демо</div>
+    <h2>Как выглядят слайды продающего вебинара</h2>
+    <p class="sub">Три слайда из демо-деки «Как эксперту провести первый продающий вебинар»: обложка, контентный слайд и оффер.</p>
+  </div>
+  <div class="slides">
+    <figure style="margin:0">
+      <div class="slide s1"><div class="orb" aria-hidden="true"></div><div class="k">Вебинар · 19:00 МСК</div><div class="t">Первый продающий вебинар без команды и бюджета</div><div class="m">Практика на 90 минут: от темы до первой заявки</div></div>
+      <figcaption class="slide-cap">Обложка: обещание результата и формат</figcaption>
+    </figure>
+    <figure style="margin:0">
+      <div class="slide s2"><div class="k">Почему зрители уходят</div><div class="t">Три момента, где вебинар теряет людей до оффера</div><ol><li><b>1</b>Первые 10 минут уходят на рассказ о себе</li><li><b>2</b>Польза звучит общими словами, без примера</li><li><b>3</b>Оффер появляется без связки с темой эфира</li></ol></div>
+      <figcaption class="slide-cap">Контент: проблема аудитории, которая подводит к продукту</figcaption>
+    </figure>
+    <figure style="margin:0">
+      <div class="slide s3"><div class="k">Только для участников эфира</div><div class="t">Курс «Свой вебинар за 14 дней»</div><div class="steps"><div class="old">34 900 ₽</div><div class="new">24 900 ₽</div></div><div class="dl">Цена действует 24 часа после эфира</div></div>
+      <figcaption class="slide-cap">Оффер: цена со скидкой и дедлайн участника</figcaption>
+    </figure>
   </div>
 </section>
 
 <section>
   <div class="head">
     <div class="eyebrow">Как устроено</div>
-    <h2>Запуск идёт по конвейеру, а не по переписке</h2>
-    <p class="sub">Каждый этап — отдельный сценарий с проверкой на выходе. Порядок жёсткий: следующий шаг забирает результат предыдущего, поэтому запуск не рассыпается, когда сдвигается дата.</p>
+    <h2>Запуск идет по конвейеру, а не по переписке</h2>
+    <p class="sub">Каждый этап — отдельный сценарий с проверкой на выходе. Следующий шаг забирает результат предыдущего, поэтому запуск не рассыпается, когда сдвигается дата.</p>
   </div>
-  <div class="flow">
-    <div class="step"><div class="n">01</div><div><h3>Концепция</h3><p>Аудитория, боли по данным звонков и опросов, ключевое сообщение, механика, этапы, точки касания.</p></div></div>
-    <div class="step"><div class="n">02</div><div><h3>Техзадания</h3><p>Лендинг дизайнеру, тексты копирайтеру, картинки и техчасть — в одном формате, без разночтений.</p></div></div>
-    <div class="step"><div class="n">03</div><div><h3>Воронка</h3><p>Письма и посты бота по сегментам: анонсы, прогрев, дожим, письмо вдогонку во время эфира.</p></div></div>
-    <div class="step"><div class="n">04</div><div><h3>Эфир</h3><p>Сценарий презентации, дека спикера, гайды участнику и спикеру, лид-магниты за регистрацию и за заказ.</p></div></div>
-    <div class="step"><div class="n">05</div><div><h3>После эфира</h3><p>Техзадание монтажёру по хронологии, разбор записи, сверка цифр и обещаний с тем, что реально прозвучало.</p></div></div>
-  </div>
-</section>
-
-<section>
-  <div class="head">
-    <div class="eyebrow">Система</div>
-    <h2>Что уже построено и работает</h2>
-    <p class="sub">Не эксперименты с нейросетями, а действующий контур, на котором каждую неделю выходит вебинар.</p>
-  </div>
-  <div class="grid-3">
-    <div class="fig"><div class="v">16</div><div class="k">ИИ-агентов под роли: стратег, копирайтер, аналитик, редактор, монтажёр</div></div>
-    <div class="fig"><div class="v">21</div><div class="k">сценарий под повторяющиеся задачи запуска</div></div>
-    <div class="fig"><div class="v">34</div><div class="k">скрипта автоматизации: выгрузка, вёрстка, доступы, проверка текста</div></div>
-  </div>
-  <ul style="margin-top:38px;max-width:74ch">
-    <li><b>Обезличивание документов по 152-ФЗ</b> — одной командой, с обратимой картой ключей: материалы уходят подрядчикам без персональных данных.</li>
-    <li><b>Сборка документов через Google API</b> — концепции, техзадания и рассылки собираются сразу в готовом виде и с открытым доступом на редактирование.</li>
-    <li><b>Проверка текста по редполитике</b> — автоматический прогон перед сдачей: числа, заголовки, разговорные обороты.</li>
+  <ul style="max-width:80ch">
+    <li><b>Концепция.</b> Аудитория и ее боли по данным звонков и опросов, ключевое сообщение, механика, этапы и точки касания.</li>
+    <li><b>Техзадания.</b> Лендинг дизайнеру, тексты копирайтеру, картинки и техчасть в одном формате, без разночтений.</li>
+    <li><b>Воронка.</b> Письма и посты бота по сегментам: анонсы, прогрев, дожим и письмо вдогонку во время эфира.</li>
+    <li><b>Эфир.</b> Сценарий презентации, дека спикера, гайды участнику и спикеру, лид-магниты за регистрацию и за заказ.</li>
+    <li><b>После эфира.</b> ТЗ монтажеру по хронологии, разбор записи, сверка цифр и обещаний с тем, что реально прозвучало.</li>
   </ul>
 </section>
 
 <section>
   <div class="head">
     <div class="eyebrow">Опыт</div>
-    <h2>Путь</h2>
+    <h2>Путь: от продаж к запускам онлайн-образования</h2>
+    <p class="sub">Больше 15 лет в продажах и работе с клиентами, с 2022 года — в интернет-маркетинге и запусках.</p>
   </div>
   <div class="tl">
     <div class="row">
       <div class="when">2022 — сейчас</div>
       <div>
-        <h3>Проджект-менеджер запусков</h3>
-        <div class="where">Онлайн-школа по внедрению ИТ и ИИ</div>
+        <h3>Проджект-продюсер</h3>
+        <div class="where">Университет Зерокодер — обучение внедрению ИТ и ИИ</div>
         <ul>
-          <li><b>Вебинар каждую неделю</b> — без пропусков: концепция, страница, воронка, эфир, разбор записи.</li>
-          <li><b>Интенсивы раз в несколько месяцев и акции к датам</b> — от идеи до готовых материалов на руках у команды.</li>
-          <li><b>Работа со спикерами</b> — брифинг, сценарий эфира, дека, разбор после: спикер получает готовый материал, а не просьбу «придумай что-нибудь».</li>
-          <li><b>Аналитика на данных, а не на ощущениях</b> — сегменты, конверсии и портреты аудитории считаю запросами к базе и сверяю вторым источником.</li>
+          <li><b>Вебинар каждую неделю</b> без пропусков: концепция, страница, воронка, эфир, разбор записи.</li>
+          <li><b>Интенсивы и акции к датам</b> — от идеи до готовых материалов на руках у команды.</li>
+          <li><b>Работа со спикерами</b>: бриф, сценарий эфира, дека и разбор после эфира.</li>
+          <li><b>Аналитика на данных</b>: сегменты, конверсии и портреты аудитории считаю запросами к базе и сверяю вторым источником.</li>
         </ul>
       </div>
     </div>
     <div class="row">
-      <div class="when">2015 — 2019</div>
+      <div class="when">2024 — 2025</div>
+      <div>
+        <h3>Проджект-менеджер</h3>
+        <div class="where">Content Hero</div>
+        <p class="d">Вела текущие и плановые активности, анализировала аудиторию и конкурентов, участвовала в разработке маркетинговых решений.</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">2022 — 2023</div>
+      <div>
+        <h3>Маркетолог</h3>
+        <div class="where">Школа креативной фотографии Маргариты Каревой</div>
+        <p class="d">Разработала маркетинговую стратегию школы и вела маркетинговую отчетность.</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">2017 — 2019</div>
       <div>
         <h3>Руководитель офиса</h3>
-        <div class="where">Турагентство</div>
-        <ul><li>Работа офиса и сотрудников, выполнение плана продаж, отношения с туроператорами, разбор сложных ситуаций с клиентами.</li></ul>
+        <div class="where">Турагентство «ВИП-Трэвел»</div>
+        <p class="d">Руководила командой из 3 человек, разрабатывала нестандартные и VIP-туры, разбирала спорные ситуации с клиентами, вела документооборот в 1С и CRM U-ON.</p>
       </div>
     </div>
     <div class="row">
       <div class="when">2007 — 2015</div>
       <div>
         <h3>Менеджер по туризму</h3>
-        <div class="where">Турагентство</div>
-        <ul><li>Подбор и продажа туров, ведение клиента от первой заявки до возвращения из поездки.</li></ul>
+        <div class="where">Турагентства «Д-Трэвел» и «ВИП-Трэвел»</div>
+        <p class="d">Подбирала и продавала туры, вела клиента от первой заявки до возвращения из поездки.</p>
       </div>
     </div>
     <div class="row">
-      <div class="when">2005 — 2007</div>
+      <div class="when">2005 — 2006</div>
       <div>
         <h3>Продавец-консультант</h3>
-        <div class="where">Сеть магазинов Zara</div>
+        <div class="where">Zara</div>
       </div>
     </div>
     <div class="row">
       <div class="when">Образование</div>
       <div>
-        <h3>Экономист</h3>
-        <div class="where">Московский государственный университет природообустройства (МГУП)</div>
+        <h3>Экономист-менеджер</h3>
+        <div class="where">Московский государственный университет природообустройства, 2007</div>
+        <ul>
+          <li><b>«Вайб-кодинг с Claude Code»</b>, Зерокодер, 2026</li>
+          <li><b>«Интернет-маркетинг»</b>, Нетология, 2021</li>
+          <li>Английский язык — уровень B1</li>
+        </ul>
       </div>
     </div>
   </div>
@@ -348,7 +498,7 @@ footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5p
     <div>
       <div class="tool-lbl">Данные и аналитика</div>
       <div class="chips">
-        <span class="chip">SQL · PostgreSQL</span><span class="chip">Python</span><span class="chip">выгрузки и отчёты</span><span class="chip">сквозная аналитика</span>
+        <span class="chip">SQL · PostgreSQL</span><span class="chip">Python</span><span class="chip">выгрузки и отчеты</span><span class="chip">сквозная аналитика</span>
       </div>
     </div>
     <div>
@@ -365,20 +515,20 @@ footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5p
     <div>
       <div class="eyebrow" style="margin-bottom:14px">Контакты</div>
       <h2>Расскажите, что запускаете</h2>
-      <p class="sub" style="margin-top:16px;max-width:44ch">Отвечу в течение дня. Если задача подходит — пришлю план работ и сроки до начала, без предварительной оплаты.</p>
+      <p class="sub" style="margin-top:16px;max-width:44ch">Отвечу в течение дня. Если задача подходит, до начала работы пришлю план, сроки и стоимость.</p>
     </div>
     <div class="lines">
       <div class="line"><span class="k">Telegram</span><a class="v" href="https://t.me/olyakhay85">@olyakhay85</a></div>
       <div class="line"><span class="k">Почта</span><a class="v" href="mailto:crombie170685@gmail.com">crombie170685@gmail.com</a></div>
-      <div class="line"><span class="k">Город</span><span class="v">Москва, UTC+3</span></div>
-      <div class="line"><span class="k">Формат</span><span class="v">Проекты и консалтинг, удалённо</span></div>
+      <div class="line"><span class="k">Резюме</span><a class="v" href="https://hh.ru/resume/6bd9a2acff04e204780039ed1f63326d706b43">hh.ru</a></div>
+      <div class="line"><span class="k">Город и формат</span><span class="v">Москва, UTC+3 · удаленно</span></div>
     </div>
   </div>
 </section>
 
 <footer>
   <span>Ольга Хайдукова · продюсер запусков</span>
-  <span>Обновлено в августе 2026</span>
+  <span>Обновлено в октябре 2026</span>
 </footer>
 
 </div>
