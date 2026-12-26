@@ -230,6 +230,46 @@ footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5p
 .case .big{overflow-wrap:anywhere}
 .offer span{color:var(--ink-soft)}
 @media(max-width:520px){header{padding-top:48px}section{padding:48px 0}.svc-card{padding:24px 20px}.offer{gap:7px}.offer .price{white-space:normal}}
+/* Видеовизитка и образцы материалов */
+.video-feature{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.35fr);gap:38px;align-items:center}
+.video-copy h2{margin:12px 0 15px}
+.video-copy p{color:var(--ink-soft);font-size:17px}
+.video-note{margin-top:20px;display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-family:"JetBrains Mono",monospace;font-size:12px}
+.video-note::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.video-frame{border-radius:8px;overflow:hidden;border:1px solid var(--rule);background:#0A1110;box-shadow:0 12px 38px #0001}
+.video-frame video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0A1110}
+.video-frame figcaption{font-size:12px;color:var(--ink-soft);background:var(--raised);padding:10px 14px;display:flex;justify-content:space-between;gap:12px}
+#examples .head{margin-bottom:28px}
+.example-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.example-card{display:flex;flex-direction:column;min-width:0;background:var(--raised);border:1px solid var(--rule);border-radius:6px;overflow:hidden;transition:border-color .2s,transform .2s}
+.example-card:hover{border-color:var(--accent-deep);transform:translateY(-2px)}
+.example-thumb{position:relative;height:205px;overflow:hidden;border-bottom:1px solid var(--rule);background:var(--raised-2);padding:20px 34px 0;cursor:pointer;border:0;width:100%;font:inherit;text-align:left}
+.example-thumb img{display:block;width:100%;height:auto;border-radius:4px 4px 0 0;box-shadow:0 5px 25px #0003}
+.example-thumb::after{content:"";position:absolute;inset:auto 0 0;height:22px;background:linear-gradient(transparent,var(--raised-2));pointer-events:none}
+.example-pagecount{position:absolute;bottom:10px;right:10px;border-radius:3px;padding:4px 8px;background:var(--bg);color:var(--ink);border:1px solid var(--rule);font-family:"JetBrains Mono",monospace;font-size:11px;z-index:2}
+.example-body{display:flex;flex-direction:column;flex:1;padding:20px 19px 18px;gap:10px}
+.example-body h3{font-family:Unbounded,"Trebuchet MS",sans-serif;font-size:19px;line-height:1.26;letter-spacing:-.03em;font-weight:600}
+.example-body p{color:var(--ink-soft);font-size:15px;line-height:1.5}
+.example-id{font:12px "JetBrains Mono",monospace;letter-spacing:.1em;color:var(--accent)}
+.example-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:auto;padding-top:12px}
+.example-btn{border:1px solid var(--accent-deep);background:var(--accent-wash);color:var(--accent);padding:8px 12px;font:600 14px "Golos Text",sans-serif;border-radius:3px;cursor:pointer}
+.example-btn:hover{background:var(--accent);color:var(--bg)}
+.example-download{font-size:12px}
+.example-foot{color:var(--ink-soft);font-size:13px;margin-top:18px}
+.example-dialog{padding:0;margin:auto;max-height:92dvh;width:min(860px,94vw);max-width:94vw;background:var(--raised);color:var(--ink);border:1px solid var(--rule);border-radius:10px;overflow:auto;box-shadow:0 20px 80px #0006}
+.example-dialog::backdrop{background:#000a}
+.dialog-head{position:sticky;top:0;display:flex;gap:14px;align-items:center;justify-content:space-between;padding:15px 20px;background:var(--raised);border-bottom:1px solid var(--rule);z-index:5}
+.dialog-head h2{font-size:19px;max-width:65%;line-height:1.35}
+.dialog-actions{display:flex;align-items:center;gap:10px}
+.dialog-close{border:1px solid var(--rule);background:var(--raised-2);color:var(--ink);font:500 25px "Golos Text",sans-serif;line-height:1;width:40px;height:40px;border-radius:4px;cursor:pointer}
+.dialog-pages{padding:16px;background:var(--bg)}
+.dialog-pages img{display:block;width:100%;max-width:760px;margin:0 auto 16px;border:1px solid var(--rule);border-radius:3px}
+.dialog-pages img:last-child{margin-bottom:0}
+@media(max-width:900px){.video-feature{grid-template-columns:1fr;gap:22px}.example-grid{grid-template-columns:1fr 1fr}.example-thumb{height:220px}}
+@media(max-width:580px){.example-grid{grid-template-columns:1fr}.example-thumb{height:205px;padding-left:44px;padding-right:44px}.example-body{padding:20px}.video-note{margin-top:14px}.video-frame figcaption{font-size:11px}.dialog-head{padding:12px}.dialog-head h2{font-size:15px}.dialog-actions{gap:7px}.dialog-actions a{font-size:12px}.dialog-pages{padding:7px}}
+@media(prefers-reduced-motion:reduce){.example-card{transition:none}}
+
+
 </style>
 </head>
 <body>
@@ -262,6 +302,21 @@ footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5p
     <div class="res"><div class="v">16 агентов</div><div class="k">система ИИ для повторяющихся маркетинговых процессов</div></div>
   </div>
 </header>
+
+<section id="video" aria-labelledby="video-title">
+ <div class="video-feature">
+   <div class="video-copy">
+     <div class="eyebrow">Видеовизитка</div>
+     <h2 id="video-title">Маркетинг как система</h2>
+     <p>За полминуты о моём подходе, реальных результатах и о том, как я помогаю бизнесу находить точки роста и упрощать маркетинговые процессы с помощью ИИ.</p>
+     <div class="video-note">35 СЕКУНД · БЕЗ ЗВУКА</div>
+   </div>
+   <figure class="video-frame">
+     <video controls playsinline preload="metadata" poster="portfolio-media/poster.webp" aria-label="Видеовизитка Ольги Хайдуковой"><source src="portfolio-media/videovizitka.mp4" type="video/mp4">Ваш браузер не воспроизводит видео.</video>
+     <figcaption><span>Ольга Хайдукова · Маркетинг и ИИ</span><span>00:35</span></figcaption>
+   </figure>
+ </div>
+</section>
 
 <section id="services">
   <div class="head">
@@ -304,6 +359,24 @@ footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5p
   <p class="note">Стоимость зависит от объема и сложности задачи. До начала фиксируем результат, сроки и стоимость. Ведение маркетинга, регулярная операционная работа и техническая реализация не входят в аудит: если нужны, обсуждаем отдельно.</p>
 </section>
 
+
+<section id="examples" aria-labelledby="examples-title">
+ <div class="head"><div class="eyebrow">Примеры материалов</div><h2 id="examples-title">Как выглядит моя работа</h2><p class="sub">Посмотрите, какие документы получают клиенты: от анализа маркетинговых данных до плана изменений и карты процесса с ИИ.</p></div>
+ <div class="example-grid"><article class="example-card">
+      <button class="example-thumb" type="button" aria-label="Открыть образец: Аудит маркетинговой воронки" data-open="audit"><img src="portfolio-media/audit-1.webp" alt="Первая страница: Аудит маркетинговой воронки"><span class="example-pagecount">PDF · 3 страницы</span></button>
+      <div class="example-body"><div class="example-id">01 / ОБРАЗЕЦ</div><h3>Аудит маркетинговой воронки</h3><p>Пример отчёта с цифрами, узкими местами и рекомендациями.</p>
+      <div class="example-actions"><button type="button" class="example-btn" data-open="audit">Посмотреть →</button><a class="example-download" href="portfolio-media/audit.pdf" download="Аудит_маркетинговой_воронки.pdf">Скачать PDF</a></div></div>
+    </article><article class="example-card">
+      <button class="example-thumb" type="button" aria-label="Открыть образец: Карта автоматизации" data-open="automation-map"><img src="portfolio-media/automation-map-1.webp" alt="Первая страница: Карта автоматизации"><span class="example-pagecount">PDF · 1 страница</span></button>
+      <div class="example-body"><div class="example-id">02 / ОБРАЗЕЦ</div><h3>Карта автоматизации</h3><p>Как выглядит сценарий работы с ИИ и точки контроля человеком.</p>
+      <div class="example-actions"><button type="button" class="example-btn" data-open="automation-map">Посмотреть →</button><a class="example-download" href="portfolio-media/automation-map.pdf" download="Карта_автоматизации.pdf">Скачать PDF</a></div></div>
+    </article><article class="example-card">
+      <button class="example-thumb" type="button" aria-label="Открыть образец: План внедрения" data-open="roadmap"><img src="portfolio-media/roadmap-1.webp" alt="Первая страница: План внедрения"><span class="example-pagecount">PDF · 1 страница</span></button>
+      <div class="example-body"><div class="example-id">03 / ОБРАЗЕЦ</div><h3>План внедрения</h3><p>Последовательность действий, ответственные и критерии готовности.</p>
+      <div class="example-actions"><button type="button" class="example-btn" data-open="roadmap">Посмотреть →</button><a class="example-download" href="portfolio-media/roadmap.pdf" download="План_внедрения.pdf">Скачать PDF</a></div></div>
+    </article></div>
+ <p class="example-foot">Демонстрационные образцы на условных данных. Это иллюстрация структуры и глубины работы, не реальные клиентские проекты.</p>
+</section>
 
 <section id="cases">
   <div class="head">
@@ -500,5 +573,25 @@ footer{border-top:1px solid var(--rule-soft);padding:30px 0 54px;font-size:13.5p
 </footer>
 
 </div>
+<dialog class="example-dialog" id="doc-audit" aria-labelledby="title-audit">
+      <div class="dialog-head"><h2 id="title-audit">Аудит маркетинговой воронки</h2><div class="dialog-actions"><a href="portfolio-media/audit.pdf" download="Аудит_маркетинговой_воронки.pdf">Скачать PDF</a><button type="button" data-close class="dialog-close" aria-label="Закрыть документ">×</button></div></div><div class="dialog-pages"><img src="portfolio-media/audit-1.webp" alt="Аудит маркетинговой воронки, страница 1 из 3"><img src="portfolio-media/audit-2.webp" alt="Аудит маркетинговой воронки, страница 2 из 3"><img src="portfolio-media/audit-3.webp" alt="Аудит маркетинговой воронки, страница 3 из 3"></div>
+    </dialog><dialog class="example-dialog" id="doc-automation-map" aria-labelledby="title-automation-map">
+      <div class="dialog-head"><h2 id="title-automation-map">Карта автоматизации</h2><div class="dialog-actions"><a href="portfolio-media/automation-map.pdf" download="Карта_автоматизации.pdf">Скачать PDF</a><button type="button" data-close class="dialog-close" aria-label="Закрыть документ">×</button></div></div><div class="dialog-pages"><img src="portfolio-media/automation-map-1.webp" alt="Карта автоматизации, страница 1 из 1"></div>
+    </dialog><dialog class="example-dialog" id="doc-roadmap" aria-labelledby="title-roadmap">
+      <div class="dialog-head"><h2 id="title-roadmap">План внедрения</h2><div class="dialog-actions"><a href="portfolio-media/roadmap.pdf" download="План_внедрения.pdf">Скачать PDF</a><button type="button" data-close class="dialog-close" aria-label="Закрыть документ">×</button></div></div><div class="dialog-pages"><img src="portfolio-media/roadmap-1.webp" alt="План внедрения, страница 1 из 1"></div>
+    </dialog>
+
+<script>
+let opener=null;
+document.addEventListener('click',e=>{
+ const open=e.target.closest('[data-open]');
+ if(open){const dlg=document.getElementById('doc-'+open.dataset.open);if(dlg){opener=open;dlg.showModal();document.body.style.overflow='hidden';dlg.scrollTop=0;}return;}
+ const close=e.target.closest('[data-close]');if(close)close.closest('dialog').close();
+ if(e.target.matches('dialog.example-dialog'))e.target.close();
+});
+document.querySelectorAll('dialog.example-dialog').forEach(dlg=>dlg.addEventListener('close',()=>{document.body.style.overflow='';if(opener)opener.focus();}));
+</script>
+
+
 </body>
 </html>
